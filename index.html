@@ -1,0 +1,1563 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#152c28">
+<title>Tokyo Local Reality Layer | Tokyo travel field guide</title>
+<style>
+:root{color-scheme:light;--ink:#16342d;--deep:#152c28;--muted:#48645b;--surface:#fffdf7;--bg:#eef3ed;--lime:#dcf889;--line:#b8cbbd;--warn:#70331c;--warn-bg:#fff2e4;font:100%/1.48 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}*{box-sizing:border-box}body{margin:0}button,select{font:inherit}a{color:#146246;text-underline-offset:.19em}button,select,summary{touch-action:manipulation}a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #936000;outline-offset:3px}.shell{width:min(100% - 1.5rem,49rem);margin:auto}.bar{background:var(--deep);color:#fff;padding:.45rem 0 .48rem;border-bottom:3px solid var(--lime)}h1{margin:0;font-weight:755;font-size:clamp(.96rem,4.3vw,1.2rem);line-height:1.2;letter-spacing:-.025em;white-space:nowrap}.badges{display:flex;flex-wrap:wrap;gap:.24rem;margin-top:.34rem}.badges span{border:1px solid #70897d;border-radius:100px;font-size:.69rem;line-height:1.22;padding:.17rem .38rem;color:#eff6ed;white-space:nowrap}main.shell{padding:.56rem 0 5.9rem}.label,.eyebrow{display:block;color:var(--muted);font-size:.79rem;font-weight:750;line-height:1.2}.label{margin:0 0 .3rem}
+select{width:100%;min-height:46px;color:var(--ink);background:var(--surface);border:1px solid #86a494;border-radius:.65rem;padding:.37rem 1.85rem .37rem .65rem;font-size:1rem;font-weight:690;text-overflow:ellipsis}.scene-name{font-size:.88rem;line-height:1.25;margin:.5rem 0 .35rem;color:var(--muted);font-weight:640}
+.chain{display:flex;align-items:stretch;flex-wrap:wrap;gap:.24rem;margin:0 0 .5rem}.stop{flex:1 0 auto;min-width:2.6rem;background:var(--deep);color:#fff;border-radius:.52rem;font-size:.75rem;font-weight:720;padding:.32rem .38rem;text-align:center;max-width:100%;display:grid;align-items:center;line-height:1.15}.hop{align-self:center;flex:0 1 auto;font-size:.68rem;line-height:1.07;font-weight:730;color:#31564b;text-align:center;padding:0 .07rem}.hop::after{content:" →";font-size:.85rem;color:#183f33}.card{border:1px solid var(--line);border-radius:.78rem;background:var(--surface);padding:.8rem .88rem;margin:.55rem 0}.verdict{border:1px solid #9fb77a;background:#eaf5d5;margin-top:0;padding:.59rem .78rem .68rem}.card h2{font-size:1.02rem;line-height:1.25;margin:0 0 .38rem}.verdict h2{font-size:.8rem;margin:0 0 .28rem;color:#355144}.lead{margin:0;letter-spacing:-.024em;font-size:clamp(1.12rem,4.5vw,1.55rem);font-weight:755;line-height:1.19;max-width:48ch}.card p:not(.lead){margin:.36rem 0}.card ul{padding-left:1.19rem;margin:.34rem 0}.card li+li{margin-top:.35rem}.alerts:empty{display:none}.alert{border-left:.25rem solid #a3482b;background:var(--warn-bg);padding:.65rem .8rem;margin:.55rem 0;border-radius:.4rem;color:var(--warn)}.alert p{margin:.16rem 0 .28rem}.tag{border:1px solid #8aaa99;border-radius:99px;padding:.09rem .4rem;white-space:nowrap;font-size:.73rem;font-weight:730;background:#ecf5ea;color:#254839}.tag[data-status=UNVERIFIED]{background:#fff1e5;border-color:#bd936e;color:#743c25}.tag[data-status=PARTIAL]{background:#fff4cd;border-color:#b09c57;color:#604707}.item{border-top:1px solid var(--line);padding:.59rem 0}.item:first-of-type{margin-top:.4rem}.row{display:flex;align-items:baseline;flex-wrap:wrap;gap:.27rem .5rem}.sources{font-size:.84rem;display:flex;flex-wrap:wrap;gap:.2rem .75rem}.quiet{color:var(--muted);font-size:.85rem}.grid{display:grid;gap:0}.dark{color:#fff;background:var(--deep);border:0;border-radius:.55rem;padding:.46rem .85rem;font-weight:740;min-height:46px;cursor:pointer}.staffbar{position:fixed;inset:auto 0 0;z-index:2;border-top:1px solid var(--line);background:var(--surface);padding:.37rem 0 calc(.38rem + env(safe-area-inset-bottom));box-shadow:0 -2px 12px #15352b17}.staffbar .shell{display:flex;justify-content:flex-end}.staffbar button{min-width:10rem}.staffbar .jp-short{font-size:.78em;color:var(--lime);margin-left:.3rem}
+dialog{color:#101b16;background:#fff;border:2px solid #173d2e;border-radius:1rem;padding:clamp(1rem,5vw,1.5rem);width:min(34rem,100% - 1.1rem);max-height:91dvh;overflow:auto;box-shadow:0 16px 64px #0007}dialog::backdrop{background:#080f0bd4}.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:.55rem}.dialog-head h2{font-size:1rem;line-height:1.28;margin:0}.dialog-close{border:1px solid #8da99b;border-radius:.55rem;background:#f0f5ee;color:#143728;font-weight:740;min-height:44px;padding:.24rem .6rem;cursor:pointer}.jp-card{font:750 clamp(1.45rem,7vw,2.15rem)/1.55 system-ui,sans-serif;overflow-wrap:anywhere;margin:.65rem 0}.staff-english{color:#405d51;margin:.65rem 0 .18rem}
+summary{font-weight:740;cursor:pointer;min-height:44px;align-content:center}.raw{white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:25rem;background:#e5eee6;border:1px solid var(--line);padding:.6rem;border-radius:.5rem;font-size:.78rem}.copymsg{margin-left:.5rem;color:var(--muted);font-weight:650}.fine{font-size:.82rem;color:var(--muted)}[hidden]{display:none!important}
+@media(min-width:42rem){.grid{grid-template-columns:1fr 1fr;gap:.6rem}.grid>.card{margin:0}.stop{font-size:.89rem;padding:.48rem}.hop{font-size:.8rem}.bar{padding:.56rem}.badges span{font-size:.78rem}.staffbar .shell{justify-content:flex-end}}
+@media(max-width:345px){.shell{width:calc(100% - 1rem)}.stop{padding:.24rem .27rem;font-size:.72rem}.badges span{font-size:.63rem}.scene-name{font-size:.8rem}}
+
+.chooser{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:.42rem .65rem;margin:.06rem 0 .6rem}
+.chooser>div{min-width:0}
+.chooser label{display:block;margin:0 0 .14rem;font-size:.75rem;font-weight:760}
+.chooser select{font-size:1rem;min-height:46px}
+.chooser select:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #75620b;outline-offset:3px}
+.bar h1{white-space:nowrap;font-size:clamp(.94rem,4.5vw,1.36rem)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}.path-note{font-size:.83rem;font-weight:680;color:var(--muted);margin:.25rem 0 .45rem}
+@media(max-width:35rem){.chooser{grid-template-columns:1fr}.bar{padding-block:.32rem}.scene-name{margin-block:.1rem .32rem}.chooser>div{display:grid;grid-template-columns:4.5rem minmax(0,1fr);align-items:center;gap:.28rem}.chooser select{min-width:0;padding-left:.5rem}}
+
+.agent-links{display:flex;flex-wrap:wrap;gap:.45rem;margin:.55rem 0 .25rem}.agent-links a{display:inline-flex;align-items:center;min-height:44px;padding:.2rem .67rem;border:1px solid #86a494;border-radius:.55rem;font-weight:740;color:#16342d;background:#fffdf7}.partner-slot{border:1px dashed #9cac9e;border-radius:.6rem;padding:.62rem .8rem;margin:.48rem 0 .9rem;color:var(--muted);font-size:.84rem}.partner-slot p{margin:.14rem 0 0}
+</style></head>
+<body>
+<header class="bar"><div class="shell"><h1>Tokyo Local Reality Layer (MVP)</h1><div class="badges" aria-label="Core principles"><span>Avoid Mega-Hubs</span><span>High-Ground First</span><span>Skip Local Buses</span></div></div></header>
+<main class="shell">
+<nav class="chooser" aria-label="Find a scene">
+<div><label for="category">Category</label><select id="category"></select></div>
+<div><label for="scene">Scene</label><select id="scene" aria-controls="scene-content"></select></div>
+</nav>
+<noscript><p>Turn on JavaScript to use the guide. The same information is in the companion JSON file.</p></noscript>
+<div id="scene-content"></div><span id="scene-update" class="sr-only" role="status"></span>
+<details class="card"><summary>View Machine-Readable JSON (For AI Agents / MCP)</summary><button type="button" class="dark" id="copy">Copy JSON</button><span class="copymsg" role="status" id="copied"></span><pre id="raw" class="raw" tabindex="0"></pre></details>
+<details class="card"><summary>Official pages to monitor</summary><ul id="monitor"></ul></details>
+<p class="fine">Operator checks and local estimates are kept separate. Fare examples are for adults. This file works offline. Source links need internet access.</p>
+<section class="card" id="agent-access" aria-labelledby="agent-title">
+  <h2 id="agent-title">API / AI Agent Access</h2>
+  <p>Use the compact JSON dataset in an AI workflow. The plain-text guide lists the seven scenes and explains the data fields. Both are static files; there is no account, API key, or live timetable.</p>
+  <div class="agent-links"><a href="./api.json">api.json</a><a href="./llms.txt">llms.txt</a></div>
+</section>
+<aside class="partner-slot" id="partner-slot" aria-labelledby="partner-title">
+  <strong id="partner-title">Optional trip planning</strong>
+  <p>Airport transfers, transit cards, and eSIM links may be added here later. No booking links are active.</p>
+</aside>
+</main>
+<div class="staffbar"><div class="shell"><button class="dark" id="staff" type="button">Show to Staff <span class="jp-short" lang="ja">日本語</span></button></div></div>
+<dialog id="staff-dialog" aria-labelledby="staff-title"><div class="dialog-head"><h2 id="staff-title"></h2><form method="dialog"><button class="dialog-close" autofocus>Close</button></form></div><p id="staff-jp" class="jp-card" lang="ja"></p><p id="staff-en" class="staff-english"></p></dialog>
+<script id="dataset" type="application/json">{
+  "schema_version": "0.5",
+  "dataset": "tokyo_local_reality_layer",
+  "verification_date_jst": "2026-12-05",
+  "language": "en",
+  "verification_policy": {
+    "route_authority": "Human local knowledge (v0.2). The route choices and three principles are preserved.",
+    "status_definitions": {
+      "VERIFIED": "Official evidence supports the value as scoped.",
+      "PARTIAL": "Some requested components have official evidence; individual unknown values are UNVERIFIED.",
+      "UNVERIFIED": "The precise requested value could not be established in eligible official sources and is not estimated."
+    },
+    "fares": "Standard adult fares in JPY. IC = reloadable transit card (e.g., Suica or PASMO). Terminal, route, reservation fees and downstream charges are explicit where relevant.",
+    "timing": "Timetable examples and single-line ride durations do not represent a typical door-to-door or transfer-inclusive journey.",
+    "assumptions": "Local impressions of maps and luggage-friction scores are heuristics, not a comparative benchmark or an accessibility rating.",
+    "separation": "official_verified contains scoped operator evidence and explicit unknowns. local_heuristic contains local estimates and observations, not official times.",
+    "local_heuristic": "Neon’s route and dining judgments, including crowd and atmosphere observations, are not verified wait times, service promises, or safety ratings."
+  },
+  "core_principles": [
+    "Avoid mega-hubs (JR Shinjuku, JR Shinagawa, JR Tokyo) whenever possible.",
+    "Start on high ground (Hongo-sanchome) and walk downhill toward Kasuga/Korakuen or Yushima/Kanda Myojin.",
+    "Do not recommend Tokyo local buses to tourists; prioritize Toei Oedo Line despite deep platforms."
+  ],
+  "nodes": [
+    {
+      "id": "hnd_to_mita_line_corridor",
+      "category": "airport_transfer",
+      "scene_title": "Haneda → Tokyo Dome / Otemachi / Kasuga (Mita Line)",
+      "origin": "Haneda Airport (HND)",
+      "destination_zone": [
+        "Hibiya",
+        "Otemachi",
+        "Suidobashi",
+        "Tokyo Dome",
+        "Kasuga",
+        "Bunkyo-ku (Mita Line)"
+      ],
+      "verdict": "Take a Keikyu train that stops at Mita, then change to the Toei Mita Line.",
+      "alerts": [
+        {
+          "code": "MITA_PLATFORM_4_ESCALATOR_WHEELCHAIR_MODE_SUSPENDED",
+          "text": "At Mita, wheelchair mode is suspended on the escalator from the connecting passage to Mita Line platform 4 (toward Nishi-takashimadaira). It still runs in ordinary mode. If you use a wheelchair, ask station staff for the detour shown on Toei’s map.",
+          "source_urls": [
+            "https://www.kotsu.metro.tokyo.jp/pickup_information/news/subway/2026/sub_i_2026111312918_h.html",
+            "https://www.kotsu.metro.tokyo.jp/pickup_information/news/pdf/2026/sub_i_2026111312918_h_01.pdf"
+          ],
+          "effective_date_jst": "2026-10-15",
+          "notice_date_jst": "2026-11-13",
+          "restoration_date": "UNVERIFIED"
+        }
+      ],
+      "scene_category": "airport_transfers",
+      "selector_label": "Haneda → Tokyo Dome / Otemachi",
+      "route_chain": [
+        {
+          "place": "Haneda"
+        },
+        {
+          "place": "Mita",
+          "via": "Keikyu / Asakusa"
+        },
+        {
+          "place": "Suidobashi / Kasuga",
+          "via": "Mita Line"
+        }
+      ],
+      "staff_card_jp": {
+        "title": "Show at Haneda or Mita",
+        "japanese_text": "三田駅に停まる電車はどれですか？ 三田駅で都営三田線の西高島平方面に乗り換えたいです。",
+        "english_meaning": "Which train stops at Mita? I’d like to change there to the Mita Line toward Nishi-takashimadaira."
+      },
+      "official_verified": {
+        "exact_ic_fare_hnd_to_suidobashi_jpy": {
+          "label": "Adult IC fare to Suidobashi",
+          "status": "VERIFIED",
+          "value": {
+            "HND_T3": 547,
+            "HND_T1_T2": 583
+          },
+          "display": "T3 ¥547; T1/T2 ¥583. That is the Keikyu fare to the operator boundary at Sengakuji plus ¥220 for the Toei leg. You do not change at Sengakuji.",
+          "sources": [
+            {
+              "title": "Keikyu T3 fare table",
+              "url": "https://www.keikyu.co.jp/ride/kakueki/pdf/KK16.pdf#page=1"
+            },
+            {
+              "title": "Keikyu T1/T2 fare table",
+              "url": "https://www.keikyu.co.jp/ride/ticket/pdf/KK17.pdf#page=1"
+            },
+            {
+              "title": "Toei IC fare table",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/fare/regular.html"
+            },
+            {
+              "title": "Toei station-pair IC matrix",
+              "url": "https://www.kotsu.metro.tokyo.jp/about/service/pdf/13sanko.pdf#page=21"
+            }
+          ],
+          "method": "Sum of official standard IC components via Sengakuji: ¥327/¥363 + ¥220."
+        },
+        "typical_duration_min": {
+          "label": "Typical total travel time",
+          "status": "UNVERIFIED",
+          "value": "UNVERIFIED",
+          "display": "The full journey via Mita, including the wait and walk at the transfer, is not verified. One weekday through train takes 19 min from T3 or 22 min from T1/T2 to Mita. Toei’s line guide implies about 14 min on the train from Mita to Suidobashi.",
+          "sources": [
+            {
+              "title": "Keikyu weekday through-train example",
+              "url": "https://norikae.keikyu.co.jp/transit/norikae/T7?d=1&date=&dw=0&sf=9624&slCode=253-6&tm=1205&tx=840110-3366-1211T"
+            },
+            {
+              "title": "Toei Mita Line timing guide",
+              "url": "https://www.kotsu.metro.tokyo.jp/toei-guide/guide2026.pdf#page=4"
+            }
+          ],
+          "verified_components": {
+            "weekday_train_example_hnd_to_mita_min": {
+              "HND_T3": 19,
+              "HND_T1_T2": 22
+            },
+            "mita_to_suidobashi_ride_min_approx": 14
+          }
+        },
+        "best_car_for_elevator_at_mita": {
+          "label": "Mita elevator and best car",
+          "status": "UNVERIFIED",
+          "value": "UNVERIFIED",
+          "display": "Toei shows the station layout and elevators. The best car for the airport-arrival direction and a continuous elevator-only transfer were not verified. Check the platform map or ask a station attendant.",
+          "sources": [
+            {
+              "title": "Toei Mita station map",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/mita.html"
+            },
+            {
+              "title": "Toei Asakusa platform diagrams",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/kanren/pdf/step_gap_asakusa.pdf#page=2"
+            },
+            {
+              "title": "Toei elevator work notices",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/kanren/inspection.html"
+            },
+            {
+              "title": "Toei Mita wheelchair-mode suspension",
+              "url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/subway/2026/sub_i_2026111312918_h.html"
+            },
+            {
+              "title": "Toei wheelchair detour map",
+              "url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/pdf/2026/sub_i_2026111312918_h_01.pdf"
+            }
+          ]
+        }
+      },
+      "local_heuristic": {
+        "google_maps_illusion": "Some map results send you through Shinagawa or Hamamatsucho for a JR train. That can mean longer walks through busy stations, even when the train times look good.",
+        "why_this_wins": "A through train runs from Keikyu onto the Toei Asakusa Line without making you change at a JR station. At Mita, stay within the Toei subway and take the Mita Line toward Nishi-takashimadaira.",
+        "galapagos_traps_to_warn": [
+          "Check the stop list before boarding. Skip Yokohama-bound trains and anything that ends at Shinagawa or Sengakuji. A train may pass through Shinagawa or Sengakuji and still be the right one.",
+          "At Mita (A08 → I04), follow the Mita Line signs. Do not walk out to JR Tamachi.",
+          "Check the stops, not just the service name: some Airport Limited Express trains do stop at Mita."
+        ],
+        "luggage_friction_score": 2,
+        "estimates": []
+      }
+    },
+    {
+      "id": "hnd_to_shinjuku_keio_via_oedo_shinsen",
+      "category": "airport_transfer",
+      "scene_title": "Haneda → Shinjuku / Keio Line (Oedo + Shinsen-Shinjuku)",
+      "origin": "Haneda Airport (HND)",
+      "destination_zone": [
+        "Shinjuku (West/South)",
+        "Keio New Line (Shinsen-Shinjuku)",
+        "Keio Line toward Chofu/Takaosanguchi"
+      ],
+      "verdict": "Ride the Tokyo Monorail to Hamamatsucho. Walk to Daimon, take the Oedo Line to Shinjuku (E27), then follow signs for the Keio New Line.",
+      "alerts": [],
+      "scene_category": "airport_transfers",
+      "selector_label": "Haneda → Shinjuku / Keio Line",
+      "route_chain": [
+        {
+          "place": "Haneda"
+        },
+        {
+          "place": "Hamamatsucho",
+          "via": "Monorail"
+        },
+        {
+          "place": "Daimon",
+          "via": "Walk"
+        },
+        {
+          "place": "Shinjuku E27",
+          "via": "Oedo"
+        },
+        {
+          "place": "Keio New Line",
+          "via": "Walk"
+        }
+      ],
+      "staff_card_jp": {
+        "title": "Show when changing trains",
+        "japanese_text": "大門から大江戸線で新宿駅（E27）に行き、京王新線に乗り換えたいです。どちらへ進めばいいですか？",
+        "english_meaning": "I want to take the Oedo Line from Daimon to Shinjuku (E27), then change to the Keio New Line. Which way should I go?"
+      },
+      "official_verified": {
+        "exact_ic_fare_monorail_plus_oedo_jpy": {
+          "label": "Adult IC fare to Toei Shinjuku",
+          "status": "VERIFIED",
+          "value": 739,
+          "display": "¥739 from any Haneda terminal: ¥519 for the monorail and ¥220 for the Oedo Line. Onward Keio travel is not included.",
+          "sources": [
+            {
+              "title": "Tokyo Monorail adult IC fare table",
+              "url": "https://www.tokyo-monorail.co.jp/guidance/pdf/fare_hamamatucho.pdf"
+            },
+            {
+              "title": "Toei station-pair IC matrix",
+              "url": "https://www.kotsu.metro.tokyo.jp/information/service/pdf/14sanko.pdf#page=22"
+            },
+            {
+              "title": "Toei adult fare bands",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/fare/regular.html"
+            }
+          ],
+          "fare_components_jpy": {
+            "monorail": 519,
+            "oedo": 220,
+            "keio": "not included"
+          }
+        },
+        "typical_duration_min": {
+          "label": "Typical total travel time",
+          "status": "UNVERIFIED",
+          "value": "UNVERIFIED",
+          "display": "Airport-to-town Express ride to Hamamatsucho: 13 min from T3, 17 from T1 and 19 from T2. Daimon to Shinjuku (E27) is about 16 min on the train. Walks, waits and the complete transfer time are not verified.",
+          "sources": [
+            {
+              "title": "Tokyo Monorail official brochure",
+              "url": "https://www.tokyo-monorail.co.jp/company/pdf/brochure.pdf#page=7"
+            },
+            {
+              "title": "Toei Oedo Line timing guide",
+              "url": "https://www.kotsu.metro.tokyo.jp/toei-guide/guide2026.pdf#page=5"
+            }
+          ],
+          "verified_components": {
+            "haneda_express_to_hamamatsucho_min": {
+              "HND_T3": 13,
+              "HND_T1": 17,
+              "HND_T2": 19
+            },
+            "daimon_to_shinjuku_e27_ride_min_approx": 16
+          }
+        },
+        "oedo_shinjuku_to_shinsen_shinjuku_transfer_notes": {
+          "label": "Oedo → Keio New Line transfer",
+          "status": "VERIFIED",
+          "value": {
+            "oedo_station": "E27",
+            "connecting_gate": "B",
+            "connecting_gate_floor": "B4F",
+            "keio_platform_floor": "B5F",
+            "keio_elevator_between": [
+              "B4F",
+              "B5F"
+            ],
+            "construction_notice_from": "2026-11-21",
+            "end_to_end_step_free": "UNVERIFIED"
+          },
+          "display": "At Shinjuku E27, follow the Keio New Line signs to connecting gate B on B4F. Keio maps an elevator between B4F and its B5F platforms. Work since Nov 21, 2026 has changed part of the walking route; follow posted signs on the platform 4 side. This does not verify an elevator-only route for the entire journey.",
+          "sources": [
+            {
+              "title": "Toei Shinjuku station map",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/map/shinjyuku.html"
+            },
+            {
+              "title": "Keio New Line station floors",
+              "url": "https://www.keio.co.jp/train/station/station_map/pdf/ko01_newline_shinjuku_floor_map.pdf"
+            },
+            {
+              "title": "Keio New Line construction notice",
+              "url": "https://www.keio.co.jp/assets/pdf/dousen_shinsen2.pdf"
+            },
+            {
+              "title": "Tokyo Monorail Hamamatsucho station map",
+              "url": "https://www.tokyo-monorail.co.jp/guidance/hamamatucho/"
+            }
+          ]
+        }
+      },
+      "local_heuristic": {
+        "google_maps_illusion": "A map may route you through Shinagawa and JR Shinjuku on the Yamanote Line. The station-to-station comparison may not convey how much walking those JR transfers involve with bags.",
+        "why_this_wins": "You avoid both JR Shinagawa and JR Shinjuku. At the Oedo Line's Shinjuku station, signs take you directly to the Keio New Line without going through the JR station.",
+        "galapagos_traps_to_warn": [
+          "Hamamatsucho is the monorail stop. Daimon (E20) is the connecting subway station. Follow Daimon and Oedo Line signs rather than entering JR gates.",
+          "At Daimon, take the train toward Roppongi / Tochomae (六本木・都庁前), not toward Ryogoku / Kasuga.",
+          "Get off at Shinjuku (E27), not Shinjuku-nishiguchi (E01). Follow Keio New Line / Shinsen-Shinjuku signs, not JR Shinjuku. Check the destination display before boarding onward."
+        ],
+        "luggage_friction_score": 3,
+        "estimates": []
+      }
+    },
+    {
+      "id": "nrt_to_ueno_subway_hub",
+      "category": "airport_transfer",
+      "scene_title": "Narita → Ueno / Ginza & Oedo Lines (Keisei Ueno Underground)",
+      "origin": "Narita Airport (NRT)",
+      "destination_zone": [
+        "Ueno",
+        "Okachimachi",
+        "Ginza Line corridor",
+        "Oedo Line corridor"
+      ],
+      "verdict": "Take Keisei to Keisei Ueno. For the Ginza or Oedo Line, stay underground when the connecting passage is open.",
+      "alerts": [
+        {
+          "code": "VERIFY_KEISEI_DESTINATION",
+          "text": "Access Express is a service name, not a destination. The official timetable includes trains to Haneda Airport and Nishi-magome. Only board a direct train if it shows Keisei Ueno, unless you have checked a connection.",
+          "source_urls": [
+            "https://keisei.ekitan.com/search/timetable/station/682-7/d1?dw=0",
+            "https://keisei.ekitan.com/search/timetable/station/254-42/d1"
+          ]
+        },
+        {
+          "code": "UENO_WALKWAY_CLOSING",
+          "text": "The B1 Ueno Chuo-dori walkway has published hours of 06:00–23:00. A late Skyliner can reach Keisei Ueno after 23:00, so a fully indoor transfer is not guaranteed at all hours.",
+          "source_urls": [
+            "https://www.kotsu.metro.tokyo.jp/pickup_information/shogakukan_collabo/pdf/shogakukan_collabo_03.pdf#page=1",
+            "https://www.city.taito.lg.jp/virtualmuseum/index.html",
+            "https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/skyliner_timetable.php"
+          ]
+        }
+      ],
+      "scene_category": "airport_transfers",
+      "selector_label": "Narita → Ueno / Ginza & Oedo Lines",
+      "route_chain": [
+        {
+          "place": "Narita"
+        },
+        {
+          "place": "Keisei Ueno",
+          "via": "Keisei"
+        },
+        {
+          "place": "Ginza / Oedo",
+          "via": "Underground"
+        }
+      ],
+      "staff_card_jp": {
+        "title": "Show at Keisei Ueno",
+        "japanese_text": "地上に出ずに、銀座線か大江戸線（上野御徒町駅）へ行けますか？ 地下通路は今通れますか？",
+        "english_meaning": "Can I reach the Ginza Line or the Oedo Line at Ueno-okachimachi without going outside? Is the underground passage open now?"
+      },
+      "official_verified": {
+        "skyliner_vs_access_express_fare_and_time": {
+          "label": "Skyliner vs. Access Express to Keisei Ueno",
+          "status": "VERIFIED",
+          "value": {
+            "skyliner": {
+              "adult_ic_base_plus_reserved_seat_jpy": 2567,
+              "base_ic_jpy": 1267,
+              "reserved_seat_supplement_jpy": 1300,
+              "adult_paper_total_jpy": 2580,
+              "ride_example_min": {
+                "NRT_T1": 44,
+                "NRT_T2_T3": 41
+              },
+              "ride_time_comparison_example": {
+                "date_local": "2026-12-07",
+                "from": "NRT_T1",
+                "depart_local": "19:00",
+                "to": "Keisei Ueno",
+                "arrive_local": "19:49",
+                "minutes": 49,
+                "changes": 0
+              }
+            },
+            "access_express": {
+              "adult_ic_jpy": {
+                "NRT_T1": 1267,
+                "NRT_T2_T3": 1267
+              },
+              "reserved_seat_supplement_jpy": 0,
+              "ride_time_examples": [
+                {
+                  "date_local": "2026-12-07",
+                  "from": "NRT_T1",
+                  "depart_local": "18:44",
+                  "to": "Keisei Ueno",
+                  "arrive_local": "19:43",
+                  "minutes": 59,
+                  "changes": 0
+                },
+                {
+                  "date_local": "2026-12-07",
+                  "from": "NRT_T2_T3",
+                  "depart_local": "18:47",
+                  "to": "Keisei Ueno",
+                  "arrive_local": "19:43",
+                  "minutes": 56,
+                  "changes": 0
+                }
+              ]
+            },
+            "main_line_limited_express": {
+              "adult_ic_jpy": {
+                "NRT_T1": 1052
+              },
+              "ride_duration_min": "UNVERIFIED"
+            },
+            "typical_duration_min": "UNVERIFIED"
+          },
+          "display": "Skyliner: ¥2,567 with an IC card plus the required reserved-seat ticket (¥1,267 + ¥1,300); ¥2,580 on paper. One weekday train takes 44 min from T1 or 41 min from the T2/T3 station. Access Express via Narita Sky Access: ¥1,267 adult IC from either airport station, no seat surcharge; direct departures are limited. Keisei’s Dec 7 example is T1 18:44 or T2/T3 18:47 → Keisei Ueno 19:43 (59 or 56 min); the next Skyliner takes 49 min (19:00 → 19:49). These are timetabled examples, not average times. Keisei’s station fare tables take precedence over a lower figure shown in its general airport guide.",
+          "sources": [
+            {
+              "title": "Keisei Skyliner fares",
+              "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/skyliner/ticket.php?vm=r"
+            },
+            {
+              "title": "Keisei official trip planner: dated comparison",
+              "url": "https://keisei.ekitan.com/naritaacs/transit/route/sf-2692/st-2059/?sf=2692&st=2059&sfname=%E6%88%90%E7%94%B0%E7%A9%BA%E6%B8%AF%28%E6%88%90%E7%94%B0%E7%AC%AC%EF%BC%91%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%29&stname=%E4%BA%AC%E6%88%90%E4%B8%8A%E9%87%8E&month=202612&day=07&hour=18&min=43&sr=0&rp=0&tp=0&ep=1"
+            },
+            {
+              "title": "Keisei official trip planner: T2/T3 example",
+              "url": "https://keisei.ekitan.com/naritaacs/transit/route/sf-1998/st-2059/?sf=1998&st=2059&sfname=%E7%A9%BA%E6%B8%AF%E7%AC%AC%EF%BC%92%E3%83%93%E3%83%AB%28%E6%88%90%E7%94%B0%E7%AC%AC%EF%BC%92%E3%83%BB%E7%AC%AC%EF%BC%93%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%29&stname=%E4%BA%AC%E6%88%90%E4%B8%8A%E9%87%8E&month=202612&day=07&hour=18&min=43&sr=0&rp=0&tp=0&ep=1"
+            },
+            {
+              "title": "Keisei Skyliner timetable",
+              "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/traffic/skyliner_timetable.php"
+            },
+            {
+              "title": "Keisei Sky Access T1 fare table",
+              "url": "https://www.keisei.co.jp/keisei/tetudou/fare/pdf/145b.pdf#page=1"
+            },
+            {
+              "title": "Keisei Sky Access T2/T3 fare table",
+              "url": "https://www.keisei.co.jp/keisei/tetudou/fare/pdf/144b.pdf#page=1"
+            },
+            {
+              "title": "Keisei Main Line T1 fare table",
+              "url": "https://www.keisei.co.jp/keisei/tetudou/fare/pdf/145a.pdf#page=1"
+            },
+            {
+              "title": "Keisei airport departure timetable",
+              "url": "https://keisei.ekitan.com/search/timetable/station/682-7/d1?dw=0"
+            }
+          ],
+          "source_discrepancy": "The general Keisei airport-guide amount differs from the station-specific ordinary fare tables. Use the current station fare tables, not the lower guide amount."
+        },
+        "underground_walk_time_keisei_ueno_to_oedo_line": {
+          "label": "Underground walk to the Oedo Line",
+          "status": "UNVERIFIED",
+          "value": "UNVERIFIED",
+          "display": "Toei maps the B1 Ueno Chuo-dori underground walkway to Ueno-okachimachi (Oedo) and Ueno-hirokoji (Ginza). The walkway hours are 06:00–23:00. Toei and Keisei publish station lift maps, but the full step-free connection and a route-specific walk time were not verified.",
+          "sources": [
+            {
+              "title": "Toei underground connection map",
+              "url": "https://www.kotsu.metro.tokyo.jp/pickup_information/shogakukan_collabo/pdf/shogakukan_collabo_03.pdf#page=1"
+            },
+            {
+              "title": "Taito City walkway hours",
+              "url": "https://www.city.taito.lg.jp/virtualmuseum/index.html"
+            },
+            {
+              "title": "Keisei Ueno station map",
+              "url": "https://www.keisei.co.jp/keisei/tetudou/stationmap/pdf/jp/101.pdf"
+            },
+            {
+              "title": "Toei Ueno-okachimachi station map",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/ueno-okachimachi.html"
+            }
+          ],
+          "verified_components": {
+            "passage_name": "Ueno Chuo-dori Underground Walkway",
+            "floor": "B1F",
+            "passage_hours_local": {
+              "opens": "06:00",
+              "closes": "23:00"
+            },
+            "accessibility_end_to_end": "UNVERIFIED"
+          }
+        }
+      },
+      "local_heuristic": {
+        "google_maps_illusion": "Some routes send you through JR Ueno or across busy streets. The subway connection does not require entering JR, and the underground route can keep you out of the rain.",
+        "why_this_wins": "The underground passage keeps you away from JR Ueno crowds and street-level crossings. Take a Skyliner or a Limited Express whose destination is Keisei Ueno. For the longer walk, follow signs for Ueno-hirokoji (Ginza Line) or Ueno-okachimachi (Oedo Line).",
+        "galapagos_traps_to_warn": [
+          "Do not head straight for the street or follow signs into JR Ueno. Follow subway / underground-passage signs if the route is open.",
+          "Look for Keisei Ueno on the train display. Some Access Express and Main Line Limited Express trains go elsewhere.",
+          "For the Oedo Line, walk to Ueno-okachimachi. It is not the same station as JR Ueno. For late arrivals, check the passage hours before relying on the indoor route."
+        ],
+        "luggage_friction_score": 2,
+        "estimates": []
+      }
+    },
+    {
+      "id": "bunkyo_downhill_walking_strategy",
+      "category": "local_mobility_strategy",
+      "scene_title": "Bunkyo / Chiyoda Walking Strategy (Hongo-sanchome Downhill)",
+      "origin": "Hongo-sanchome Station (Oedo Line / Marunouchi Line)",
+      "destination_zone": [
+        "Kasuga",
+        "Korakuen / Tokyo Dome",
+        "Yushima",
+        "Kanda Myojin"
+      ],
+      "verdict": "Start on higher ground at Hongo-sanchome. Walk down toward Kasuga / Tokyo Dome, or toward Yushima / Kanda Myojin. Skip local buses.",
+      "alerts": [],
+      "scene_category": "local_and_suburban_mobility",
+      "selector_label": "Hongo → Tokyo Dome / Kanda",
+      "route_chain": [
+        {
+          "place": "Hongo-sanchome"
+        },
+        {
+          "place": "Tokyo Dome / Kanda Myojin",
+          "via": "Downhill walk"
+        }
+      ],
+      "staff_card_jp": {
+        "title": "Show at Hongo-sanchome",
+        "japanese_text": "本郷三丁目駅から東京ドーム、または湯島・神田明神の方へ歩きたいです。地図で出口と道を教えてください。",
+        "english_meaning": "I’d like to walk from Hongo-sanchome toward Tokyo Dome or toward Yushima and Kanda Myojin. Could you point out the exit and the route on the map?"
+      },
+      "official_verified": {
+        "walking_time_hongo_to_kanda_myojin_downhill": {
+          "label": "Hongo-sanchome to Kanda Myojin",
+          "status": "UNVERIFIED",
+          "value": "UNVERIFIED",
+          "display": "No railway operator source verified minutes for this specific walk. The shrine lists walks from other stations and has stone steps on some approaches.",
+          "sources": [
+            {
+              "title": "Toei Hongo-sanchome station map",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/hongo-sanchome.html"
+            },
+            {
+              "title": "Toei Oedo Line accessibility guide",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/kanren/pdf/barrierfree_guide_oedo.pdf#page=2"
+            },
+            {
+              "title": "Kanda Myojin access (venue context)",
+              "url": "https://www.kandamyoujin.or.jp/access/"
+            },
+            {
+              "title": "Kanda Myojin grounds (venue context)",
+              "url": "https://www.kandamyoujin.or.jp/keidai/"
+            }
+          ],
+          "walking_duration_min": "UNVERIFIED",
+          "verified_operator_wayfinding": {
+            "platform_lift_near_car": 5,
+            "street_lift_exit": "5",
+            "marunouchi_transfer": "street level"
+          }
+        },
+        "walking_time_hongo_to_tokyo_dome_downhill": {
+          "label": "Hongo-sanchome to Tokyo Dome",
+          "status": "UNVERIFIED",
+          "value": "UNVERIFIED",
+          "display": "No railway operator source verified minutes to a specific Tokyo Dome gate. A 2020 Tokyo Dome map placed Hongo-sanchome within a 15-minute walking area, not a timed route or an estimate for this field.",
+          "sources": [
+            {
+              "title": "Toei Hongo-sanchome station map",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/hongo-sanchome.html"
+            },
+            {
+              "title": "Tokyo Dome walk-area map (venue context)",
+              "url": "https://www.tokyo-dome.co.jp/dome/new-normal/pdf/access.pdf#page=1"
+            },
+            {
+              "title": "Hongo plateau context (Tokyo Metro)",
+              "url": "https://www.tokyometro.jp/enjoy/freepaper/news_info/pdf/2021/metronews_202107.pdf#page=4"
+            }
+          ],
+          "walking_duration_min": "UNVERIFIED",
+          "venue_map_only": {
+            "walking_area_min": 15,
+            "map_year": 2020,
+            "not_route_specific": true
+          }
+        }
+      },
+      "local_heuristic": {
+        "google_maps_illusion": "A map may put you at the bottom of the hill, in Kasuga or Yushima, and ask you to walk up toward Hongo. It may also suggest a short bus ride without conveying how easy it is to find the right stop and service.",
+        "why_this_wins": "Starting on the Hongo plateau avoids doing the main uphill leg in reverse. This is a high-ground strategy, not a promise that every block slopes down, has no steps or is accessible.",
+        "galapagos_traps_to_warn": [
+          "Avoid local buses for this strategy unless someone who knows the area is guiding you.",
+          "Walking from Kasuga or Yushima toward Hongo reverses the strategy and can put the steeper climbs at the start.",
+          "At Oedo Line Hongo-sanchome (E08), Toei maps the platform elevator near car 5 and the street elevator at Exit 5. The connection to the Marunouchi Line is at street level."
+        ],
+        "luggage_friction_score": 2,
+        "estimates": []
+      }
+    },
+    {
+      "id": "shinsen_shinjuku_to_chofu_jindaiji",
+      "category": "local_and_suburban_mobility",
+      "scene_category": "local_and_suburban_mobility",
+      "scene_title": "Shinsen-Shinjuku → Chofu & Jindaiji (No-Transfer & Walk Option)",
+      "selector_label": "Shinsen-Shinjuku → Chofu & Jindaiji",
+      "origin": "Shinsen-Shinjuku Station (Keio New Line)",
+      "destination_zone": [
+        "Chofu",
+        "Jindaiji Temple",
+        "Jindai Botanical Gardens",
+        "Fuda Tenjin Shrine",
+        "UEC (Univ. of Electro-Communications)",
+        "UEC Cafeteria (visitor access UNVERIFIED)"
+      ],
+      "verdict": "With bags or kids, stay on one train to Chofu. For Jindaiji, ask at the gate office about the bus, or walk via Fuda Tenjin Shrine and UEC.",
+      "route_chain": [
+        {
+          "place": "Shinsen-Shinjuku"
+        },
+        {
+          "place": "Chofu",
+          "via": "Keio · direct"
+        },
+        {
+          "place": "Jindaiji",
+          "via": "Bus or walk"
+        }
+      ],
+      "staff_card_jp": {
+        "title": "Show at Chofu Station Gate Office",
+        "japanese_text": "深大寺（じんだいじ）行きのバス乗り場と、次の発車時刻を教えてください。",
+        "english_meaning": "Please tell me the bus stop for Jindaiji Temple and the next departure time."
+      },
+      "local_heuristic": {
+        "google_maps_illusion": "A map may send you off at Sasazuka to catch a Limited Express. The time saved may not be worth moving bags or a stroller between platforms. It may also miss the shrine-and-campus walk.",
+        "why_this_wins": "Staying on a Chofu-bound through train avoids an extra change. If the bus signs are confusing, ask the gate office. The walk via the shrine and UEC is a quieter option. Treat the cafeteria as a possible stop only if visitor access is confirmed. The Jindaiji bus is an explicit suburban exception to the general no-local-buses rule.",
+        "galapagos_traps_to_warn": [
+          "Consider the Sasazuka switch to a Limited Express only if you are travelling light and solo. With bags or children, stay on your train to Chofu.",
+          "Some trains end at Sasazuka. Pick one whose stop list includes Chofu. Beyond Chofu, trains split toward Hashimoto or Keio-Hachioji / Takaosanguchi; check the destination.",
+          "On the return, use the Keio stop named Jindaiji and board 調34 marked 調布駅北口 (Chofu Station North Exit). 丘21 leaves from the same point but goes to Tsutsujigaoka.",
+          "The local walk estimate is about 30 minutes via Fuda Tenjin Shrine and UEC. Do not count on being able to enter the cafeteria as a visitor."
+        ],
+        "luggage_friction_score": 2,
+        "time_difference_sasazuka_transfer_min": 10,
+        "walk_chofu_to_jindaiji_min": 30,
+        "estimates": [
+          {
+            "label": "Sasazuka change",
+            "minutes": 10,
+            "display": "Changing to a Limited Express may save about 10 minutes in local experience; this varies by departure and is not a timetable result."
+          },
+          {
+            "label": "Chofu to Jindaiji on foot",
+            "minutes": 30,
+            "display": "Allow around 30 minutes via Fuda Tenjin Shrine and UEC, before stops. This is not an operator’s walking time."
+          }
+        ],
+        "sasazuka_transfer_time_saved_min": 10,
+        "strategy_exception": {
+          "to_general_bus_avoidance": true,
+          "scope": "Chofu Station to Jindaiji on the signed suburban route only"
+        }
+      },
+      "alerts": [
+        {
+          "code": "JINDAIJI_STOP_NAMES_DIFFER",
+          "text": "There is one Keio boarding point at the stop named Jindaiji, but it serves both 調34 (Chofu Station North Exit) and 丘21 (Tsutsujigaoka). The separate Odakyu boarding points named Jindaiji go toward Kichijoji or Mitaka. Board by destination, not by the stop name alone.",
+          "source_urls": [
+            "https://transfer.navitime.biz/bus-navi/pc/diagram/BusAboardMap?date=2026-12-02&stCode=00020603",
+            "https://transfer.navitime.biz/odakyubus/pc/diagram/BusAboardMap?stCode=00070079",
+            "https://transfer.navitime.biz/odakyubus/pc/diagram/BusAboardMap?date=2026-11-30&stCode=00070053"
+          ]
+        },
+        {
+          "code": "UEC_CAFETERIA_PUBLIC_ACCESS_NOT_ESTABLISHED",
+          "text": "UEC allows visits to its grounds subject to restrictions, but asks visitors not to enter buildings unless the facility is open to the public. The cafeteria is not on UEC’s public-facility list. Ask the co-op before planning to eat there.",
+          "source_urls": [
+            "https://www.uec.ac.jp/about/facilities/extramural.html",
+            "https://www.uec.ac.jp/campus/welfare/restaurant.html"
+          ]
+        }
+      ],
+      "official_verified": {
+        "keio_fare_shinsen_shinjuku_to_chofu_jpy": {
+          "label": "Keio New Line / Keio Line fare",
+          "status": "VERIFIED",
+          "value": {
+            "adult_ic_jpy": 273,
+            "adult_paper_jpy": 280,
+            "transfer_in_sasazuka_required": false,
+            "current_direct_ride_min": "UNVERIFIED"
+          },
+          "display": "¥273 by IC card or ¥280 with a paper ticket. Choose a through train that lists Chofu, not one ending at Sasazuka. No official current timing comparison was verified. At Chofu, the station office is beside the B1 Central Gate; use the intercom at the East Gate.",
+          "sources": [
+            {
+              "title": "Keio Shinjuku / New Line fare table",
+              "url": "https://www.keio.co.jp/global/routes/stations/shinjuku/"
+            },
+            {
+              "title": "Toei weekday departure board",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/timetable/shinjuku/S01WD.html"
+            },
+            {
+              "title": "Keio Chofu station map",
+              "url": "https://www.keio.co.jp/train/station/station_map/pdf/ko18_chofu.pdf#page=1"
+            },
+            {
+              "title": "Keio Chofu rail lines",
+              "url": "https://www.keio.co.jp/train/station/ko18_chofu/"
+            }
+          ]
+        },
+        "chofu_to_jindaiji_bus_operators_and_fare": {
+          "label": "Chofu station to the temple area by bus",
+          "status": "VERIFIED",
+          "value": {
+            "keio": {
+              "route_codes": [
+                "調34"
+              ],
+              "boarding": "Chofu Station North Exit, stand 11",
+              "alight": "Jindaiji (深大寺)",
+              "adult_ic_jpy": 230,
+              "adult_cash_jpy": 230,
+              "return_boarding_point_count_at_named_stop": 1,
+              "other_route_at_return_stop": {
+                "route_code": "丘21",
+                "destination": "Tsutsujigaoka Station North Exit"
+              }
+            },
+            "odakyu": {
+              "route_codes": [
+                "吉05",
+                "吉06",
+                "鷹56"
+              ],
+              "boarding": "Chofu Station North Exit, stand 12",
+              "alight": "Jindaiji-iriguchi (深大寺入口)",
+              "adult_ic_jpy": 250,
+              "adult_cash_jpy": 250
+            },
+            "keio_ride_example": {
+              "date_jst": "2026-12-07",
+              "depart": "10:11",
+              "arrive": "10:30",
+              "duration_min": 19
+            }
+          },
+          "display": "Keio Bus 調34: north exit stand 11 to Jindaiji (深大寺), ¥230 with cash or IC. Odakyu Bus 吉05, 吉06 or 鷹56: north exit stand 12 to Jindaiji-iriguchi (深大寺入口), ¥250 with cash or IC. These are different stops. One Keio timetable example is 19 minutes; check the next service.",
+          "sources": [
+            {
+              "title": "Official north-exit boarding map",
+              "url": "https://transfer.navitime.biz/bus-navi/pc/diagram/BusAboardMap?date=2026-12-05&stCode=00020920"
+            },
+            {
+              "title": "Keio Bus fare table",
+              "url": "https://www.keio-bus.com/bus/fare/"
+            },
+            {
+              "title": "Keio Bus 調34 dated timetable",
+              "url": "https://transfer.navitime.biz/bus-navi/pc/diagram/BusRouteTimetable?course=0000401276&datetime=2026-12-07T10:11:00&node=00020920&operation=80400057&stop-no=1"
+            },
+            {
+              "title": "Odakyu Bus fare table",
+              "url": "https://www.odakyubus.co.jp/regular/tariff/tokyo/"
+            },
+            {
+              "title": "Jindaiji Temple access",
+              "url": "https://www.jindaiji.or.jp/contact/general-information.php"
+            },
+            {
+              "title": "Odakyu Chofu North Exit boarding map",
+              "url": "https://transfer.navitime.biz/odakyubus/pc/diagram/BusAboardMap?stCode=00070059"
+            },
+            {
+              "title": "Keio return boarding point at Jindaiji",
+              "url": "https://transfer.navitime.biz/bus-navi/pc/diagram/BusAboardMap?date=2026-12-02&stCode=00020603"
+            }
+          ]
+        },
+        "uec_cafeteria_public_access_and_hours": {
+          "label": "UEC co-op cafeteria: hours and visitor access",
+          "status": "PARTIAL",
+          "value": {
+            "public_access": "UNVERIFIED",
+            "building_entry": "Visitors may not enter buildings unless the facility is open to the public; ask the co-op before relying on access.",
+            "location": "University Hall (大学会館), 2F",
+            "regular_hours_jst": {
+              "mon_fri": [
+                "11:30",
+                "15:00"
+              ],
+              "sat_sun_holidays": "closed",
+              "exceptions": "Check co-op calendar"
+            },
+            "december_2026_hours_jst": {
+              "regular_dates": [
+                4,
+                7,
+                8,
+                9,
+                10,
+                11,
+                14,
+                15,
+                16,
+                17,
+                18,
+                21,
+                22,
+                23,
+                24
+              ],
+              "regular": [
+                "11:30",
+                "15:00"
+              ],
+              "short_dates": [
+                1,
+                2,
+                3
+              ],
+              "short": [
+                "11:30",
+                "13:30"
+              ],
+              "closed": "Weekends and Dec 25–31"
+            }
+          },
+          "display": "University Hall, 2F. Regular hours: weekdays 11:30–15:00, closed weekends and holidays; academic breaks can change this. The December calendar shows Dec 25–31 closed. Hours do not imply public access. Ask the co-op before entering or counting on a meal.",
+          "sources": [
+            {
+              "title": "University cafeteria location and regular hours",
+              "url": "https://www.uec.ac.jp/campus/welfare/restaurant.html"
+            },
+            {
+              "title": "Co-op December operating calendar",
+              "url": "https://www.univcoop.jp/uec/schedule/schedule_202612.html"
+            },
+            {
+              "title": "Co-op current operating calendars",
+              "url": "https://www.univcoop.jp/uec/schedule/"
+            },
+            {
+              "title": "University visitor policy",
+              "url": "https://www.uec.ac.jp/about/facilities/extramural.html"
+            }
+          ]
+        },
+        "walk_waypoints": {
+          "label": "Walking route landmarks",
+          "status": "VERIFIED",
+          "value": {
+            "campus": "University of Electro-Communications",
+            "adjacent_shrine": "Fuda Tenjin Shrine",
+            "direction_to_jindaiji": "north of campus",
+            "walk_time_for_this_route_min": "UNVERIFIED"
+          },
+          "display": "UEC places Fuda Tenjin Shrine by the campus and Jindaiji and the botanical garden to the north. The 30-minute walk is a separate local estimate.",
+          "sources": [
+            {
+              "title": "UEC campus and neighbourhood",
+              "url": "https://www.uec.ac.jp/about/profile/aboutuec.html"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tokyo_dome_bunkyo_dining_zoning",
+      "category": "dining_and_safety_zones",
+      "scene_category": "dining_and_safety_zones",
+      "scene_title": "Tokyo Dome & Bunkyo: Escaping Event Crowds for Local Food",
+      "selector_label": "Tokyo Dome & Bunkyo dining",
+      "target_area": [
+        "Tokyo Dome",
+        "Suidobashi",
+        "Korakuen",
+        "Kasuga"
+      ],
+      "verdict": "On event days, skip the Dome complex. Head toward Korakuen or Kasuga, or go south from Suidobashi toward Jimbocho for more places to eat.",
+      "route_chain": [
+        {
+          "place": "Tokyo Dome"
+        },
+        {
+          "place": "Leave the venue blocks",
+          "via": "Walk"
+        },
+        {
+          "place": "Korakuen / Kasuga or Jimbocho",
+          "via": "Choose a zone"
+        }
+      ],
+      "staff_card_jp": {
+        "title": "Show at a local restaurant",
+        "japanese_text": "一人です。おすすめの料理を教えていただけますか？ 現金で払えますか？",
+        "english_meaning": "A table for one, please. What would you recommend? Can I pay in cash?"
+      },
+      "alerts": [
+        {
+          "code": "SUIDOBASHI_SOUTH_IS_A_DIRECTION",
+          "text": "JR Suidobashi signs say East Exit and West Exit, not “South Exit.” South means head away from the Dome toward Jimbocho and Hakusan-dori. Coming from the Toei Mita Line, look for A2 and then head south.",
+          "source_urls": [
+            "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=891",
+            "https://www.kotsu.metro.tokyo.jp/subway/stations/suidobashi.html",
+            "https://www.tokyo-dome.co.jp/dome/access"
+          ]
+        }
+      ],
+      "official_verified": {
+        "koraku_daini_apartment_location_and_station_exit": {
+          "label": "Korakuen No. 2 Apartment",
+          "status": "PARTIAL",
+          "value": {
+            "official_name_jp": "後楽園第2アパート",
+            "address": "1-2-7 Kasuga, Bunkyo City, Tokyo",
+            "metro_exit_candidate": "1",
+            "official_nearest_exit": "UNVERIFIED",
+            "ground_floor_tenant_roster": "UNVERIFIED"
+          },
+          "display": "The ward and metropolitan records confirm 1-2-7 Kasuga. SDT Tokyo’s own shop lists the same address. Korakuen Exit 1 is a map-based lead, not a verified nearest-exit or step-free instruction. Check the map before choosing an exit.",
+          "sources": [
+            {
+              "title": "Bunkyo Ward · Korakuen No. 2 Apartment address",
+              "url": "https://www.city.bunkyo.lg.jp/documents/7412/202412511310.pdf#page=1"
+            },
+            {
+              "title": "Tokyo Metropolitan Gazette · Public housing address",
+              "url": "https://www.tokyoto-koho.metro.tokyo.lg.jp/files/koho/y2025/14-1.pdf#page=6"
+            },
+            {
+              "title": "Tokyo Metro · Korakuen station map",
+              "url": "https://www.tokyometro.jp/station/korakuen/yardmap/index_print.html"
+            },
+            {
+              "title": "Bunkyo Ward · Area planning map (p. 16)",
+              "url": "https://www.city.bunkyo.lg.jp/documents/4458/shiryo2.pdf#page=16"
+            },
+            {
+              "title": "SDT Tokyo · Restaurant operator’s address",
+              "url": "https://sdttokyo.official.ec/about"
+            }
+          ]
+        },
+        "suidobashi_southbound_wayfinding": {
+          "label": "Suidobashi signs and exits",
+          "status": "VERIFIED",
+          "value": {
+            "jr_signed_exits": [
+              "East",
+              "West"
+            ],
+            "jr_south_exit_exists": false,
+            "toei_southbound_start": "A2"
+          },
+          "display": "JR has East and West exits. Toei Mita Line Exit A2 is a signed starting point on the JR-station side. “South” here is a walking direction, not an exit label.",
+          "sources": [
+            {
+              "title": "JR East · Suidobashi station and exits",
+              "url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=891"
+            },
+            {
+              "title": "Toei Subway · Suidobashi station and exit map",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/suidobashi.html"
+            },
+            {
+              "title": "Tokyo Dome · Venue access routes",
+              "url": "https://www.tokyo-dome.co.jp/dome/access"
+            }
+          ]
+        },
+        "event_schedule": {
+          "label": "Is there a Dome event today?",
+          "status": "VERIFIED",
+          "value": {
+            "official_calendar_url": "https://www.tokyo-dome.co.jp/dome/event",
+            "crowd_levels": "UNVERIFIED"
+          },
+          "display": "Use the venue calendar for event dates and start times. It does not measure queues or guarantee a quieter route.",
+          "sources": [
+            {
+              "title": "Tokyo Dome · Event calendar",
+              "url": "https://www.tokyo-dome.co.jp/dome/event"
+            },
+            {
+              "title": "Toei Subway · Kasuga station map",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/kasuga.html"
+            }
+          ]
+        }
+      },
+      "local_heuristic": {
+        "google_maps_illusion": "A map may send you to LaQua, Meets Port, or the most obvious station exit. Those are also natural gathering points before and after a game or concert.",
+        "why_this_wins": "The local playbook looks beyond the stadium first. Try the street-facing eateries around Korakuen No. 2 Apartment or head south toward the restaurant streets near Jimbocho. Neither direction guarantees a short wait.",
+        "galapagos_traps_to_warn": [
+          "Avoid getting funneled into Dome-connected malls and the main Suidobashi foot traffic around event start and finish times.",
+          "The ground-floor restaurant row at Korakuen No. 2 Apartment is an unvisited local observation. It may look approachable; actual waits and service are unverified.",
+          "On the Suidobashi side, walk south toward Jimbocho and Hakusan-dori; do not look for a signed South Exit.",
+          "A street with several restaurants gives you a quick fallback. Staff may be used to visitors, but English menus and smooth service vary by venue."
+        ],
+        "observations": {
+          "korakuen_kasuga_relative_crowding": "Often calmer in local experience; not measured.",
+          "apartment_eateries": "Observed from outside, not visited.",
+          "restaurant_density_rule": "More nearby alternatives improve your odds; not a language or service guarantee."
+        },
+        "zones": [
+          {
+            "role": "avoid_at_event_peaks",
+            "area": "Dome-linked complexes and Suidobashi stadium approaches",
+            "examples": [
+              "LaQua",
+              "Meets Port",
+              "JR East and West Exit stadium approaches"
+            ]
+          },
+          {
+            "role": "dining_alternative",
+            "area": "Korakuen / Kasuga",
+            "landmark": "Korakuen No. 2 Apartment"
+          },
+          {
+            "role": "dining_alternative",
+            "area": "South of JR Suidobashi",
+            "landmark": "Jimbocho / Hakusan-dori"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shinjuku_safe_dining_zoning",
+      "category": "dining_and_safety_zones",
+      "scene_category": "dining_and_safety_zones",
+      "scene_title": "Shinjuku Dining & Safety Map: Where to Avoid vs. Where to Eat",
+      "selector_label": "Shinjuku dining & safety",
+      "target_area": [
+        "Shinjuku",
+        "Kabukicho",
+        "Shinjuku-sanchome",
+        "Nishi-Shinjuku"
+      ],
+      "verdict": "For dinner, avoid following touts into Kabukicho and skip the Piccadilly crowds. Pick the Yodobashi side, Suehiro-dori, or a Nishi-Shinjuku tower restaurant.",
+      "route_chain": [
+        {
+          "place": "Shinjuku"
+        },
+        {
+          "place": "Skip the busiest blocks",
+          "via": "Walk"
+        },
+        {
+          "place": "West side / Suehiro-dori / towers",
+          "via": "Choose a zone"
+        }
+      ],
+      "staff_card_jp": {
+        "title": "Show at an izakaya or restaurant",
+        "japanese_text": "予約はしていません。お通し（席料）やワンドリンク制はありますか？",
+        "english_meaning": "I don’t have a reservation. Is there a cover charge or a one-drink minimum?"
+      },
+      "alerts": [],
+      "official_verified": {
+        "shinjuku_sanchome_suehiro_dori_nearest_exit": {
+          "label": "Suehiro-dori · use Exit C3",
+          "status": "VERIFIED",
+          "value": {
+            "recommended_exit": "C3",
+            "scope": "Near the Shinjuku 3-3-5 entrance/intersection of the shopping street, not every restaurant",
+            "landmark": "Suehiro-tei, 3-6-12 Shinjuku"
+          },
+          "display": "The local tourism association directs visitors to Exit C3 for the Suehiro-dori shopping street near 3-3-5 Shinjuku. Look for Suehiro-tei, the traditional comedy theater, at 3-6-12. For step-free access check the current station map.",
+          "sources": [
+            {
+              "title": "Shinjuku Tourism Association · Suehiro-dori access from C3",
+              "url": "https://www.kanko-shinjuku.jp/event/st-20250630-cy-2025-cm-6-so-ne-vi-1120/article_5398.html"
+            },
+            {
+              "title": "Tokyo Metro · Shinjuku-sanchome station map",
+              "url": "https://www.tokyometro.jp/station/shinjuku-sanchome/yardmap/index_print.html"
+            },
+            {
+              "title": "Toei Subway · Shinjuku-sanchome station",
+              "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/shinjuku-sanchome.html"
+            },
+            {
+              "title": "Suehiro-tei · Venue address",
+              "url": "https://suehirotei.com/"
+            }
+          ]
+        },
+        "kabukicho_tout_advisory": {
+          "label": "Kabukicho · police warning",
+          "status": "VERIFIED",
+          "value": {
+            "warning": "Touting and overcharging",
+            "avoid_following_street_touts": true,
+            "safe_zone_guarantee": false
+          },
+          "display": "Shinjuku Police warn about street touts and inflated bills around Kabukicho. Do not follow a street invite. Choose a specific venue yourself and check prices or cover charges before sitting down. No area is guaranteed risk-free.",
+          "sources": [
+            {
+              "title": "Shinjuku Police · Touts and overcharging advice",
+              "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/shinjuku/about_ps/safe_drinking.html"
+            },
+            {
+              "title": "Shinjuku Ward · Street solicitation ordinance",
+              "url": "https://www.city.shinjuku.lg.jp/anzen/kikikanri01_000001_00057.html"
+            }
+          ]
+        },
+        "west_side_and_tower_waypoints": {
+          "label": "West-side dining landmarks",
+          "status": "VERIFIED",
+          "value": {
+            "west_landmark": "Yodobashi Camera, Shinjuku West Main Store",
+            "tower_example": "Shinjuku Sumitomo Building",
+            "crowds_or_safety_ratings": "UNVERIFIED"
+          },
+          "display": "Use the West Main Store as a landmark on the Yodobashi side, and check the Shinjuku Sumitomo Building directory for tower dining. Crowd levels, views, and open seats vary by venue and time.",
+          "sources": [
+            {
+              "title": "Yodobashi Camera · West Shinjuku store map",
+              "url": "https://www.yodobashi.com/ec/store/map/0011/"
+            },
+            {
+              "title": "Sumitomo Realty · Tower shops and dining",
+              "url": "https://office.sumitomo-rd.co.jp/shops"
+            }
+          ]
+        }
+      },
+      "local_heuristic": {
+        "google_maps_illusion": "“Popular” and “busy” can point you straight into the Piccadilly or Kabukicho crowds. Neither label tells you where to avoid street touts or how a venue handles charges.",
+        "why_this_wins": "This local strategy keeps three alternatives open: the Yodobashi side for convenience, Suehiro-dori for an east-side dinner, or a tower restaurant near the hotels and government complex.",
+        "galapagos_traps_to_warn": [
+          "Avoid wandering into Kabukicho 1-chome north of Yasukuni-dori without a destination, especially Central Road, Higashi-dori, and the Godzilla Head blocks. There are good venues; pick one before you enter and ignore street touts.",
+          "For the west side, the lanes around Yodobashi are a practical local pick. Moderate crowds and lower friction are a local impression, not a promise of safety or transparent pricing.",
+          "On the east side, try Suehiro-dori in Shinjuku-sanchome rather than circling the Piccadilly blocks.",
+          "Near Keio Plaza Hotel, Hilton Tokyo, or the government observatories, try a Nishi-Shinjuku tower restaurant. Check hours and cover charges, and ask whether a view is available."
+        ],
+        "observations": {
+          "yodobashi_side": "Convenient alternatives and often less friction, not a safety claim.",
+          "suehiro_dori": "Calmer dining feel in local experience.",
+          "tower_dining": "Possible views and a calmer setting; no guarantee."
+        },
+        "zones": [
+          {
+            "role": "avoid_unplanned_walk_in",
+            "area": "Kabukicho 1-chome north of Yasukuni-dori",
+            "examples": [
+              "Central Road",
+              "Higashi-dori",
+              "Godzilla Head blocks"
+            ]
+          },
+          {
+            "role": "avoid_at_peak_crowding",
+            "area": "Shinjuku Piccadilly blocks"
+          },
+          {
+            "role": "dining_alternative",
+            "area": "West Shinjuku near Yodobashi Camera"
+          },
+          {
+            "role": "dining_alternative",
+            "area": "Suehiro-dori in Shinjuku-sanchome",
+            "wayfinding_ref": "shinjuku_sanchome_suehiro_dori_nearest_exit"
+          },
+          {
+            "role": "dining_alternative",
+            "area": "Nishi-Shinjuku tower dining floors"
+          }
+        ]
+      }
+    }
+  ],
+  "monitoring_urls": [
+    {
+      "operator": "Keikyu",
+      "title": "Official notices",
+      "url": "https://www.keikyu.co.jp/",
+      "watch_for": "Airport timetables, fare revisions and station project updates"
+    },
+    {
+      "operator": "Keikyu",
+      "title": "Current train status",
+      "url": "https://unkou.keikyu.co.jp/index.html",
+      "watch_for": "Airport Line / Asakusa through-service disruptions"
+    },
+    {
+      "operator": "Keikyu",
+      "title": "Tickets, IC and fares",
+      "url": "https://www.keikyu.co.jp/ride/ticket/",
+      "watch_for": "Haneda adult IC fares, airport surcharge and discounts"
+    },
+    {
+      "operator": "Toei Subway",
+      "title": "Fares",
+      "url": "https://www.kotsu.metro.tokyo.jp/subway/fare/regular.html",
+      "watch_for": "Adult IC fare changes"
+    },
+    {
+      "operator": "Toei Subway",
+      "title": "Service status",
+      "url": "https://www.kotsu.metro.tokyo.jp/subway/schedule/",
+      "watch_for": "Asakusa, Mita and Oedo line disruptions"
+    },
+    {
+      "operator": "Toei Subway",
+      "title": "Elevator work and outages",
+      "url": "https://www.kotsu.metro.tokyo.jp/subway/kanren/inspection.html",
+      "watch_for": "Lift closures at Mita, Daimon, Shinjuku, Ueno-okachimachi and Hongo-sanchome"
+    },
+    {
+      "operator": "Toei Subway",
+      "title": "Accessibility improvement works",
+      "url": "https://www.kotsu.metro.tokyo.jp/initiatives/accessibility/subway_improvement/",
+      "watch_for": "Future construction and changes to step-free access"
+    },
+    {
+      "operator": "Toei Subway",
+      "title": "Mita station",
+      "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/mita.html",
+      "watch_for": "A08/I04 transfer and station map"
+    },
+    {
+      "operator": "Toei Subway",
+      "title": "Ueno-okachimachi station",
+      "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/ueno-okachimachi.html",
+      "watch_for": "Underground access and lift maps"
+    },
+    {
+      "operator": "Toei Subway",
+      "title": "Hongo-sanchome station",
+      "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/hongo-sanchome.html",
+      "watch_for": "Exit 5 lift and exit map changes"
+    },
+    {
+      "operator": "Tokyo Monorail",
+      "title": "Official notices",
+      "url": "https://www.tokyo-monorail.co.jp/news/",
+      "watch_for": "Revisions to fares, schedules and station access"
+    },
+    {
+      "operator": "Tokyo Monorail",
+      "title": "Hamamatsucho station",
+      "url": "https://www.tokyo-monorail.co.jp/guidance/hamamatucho/",
+      "watch_for": "Station rebuild, entrances, elevators and Daimon connection"
+    },
+    {
+      "operator": "Tokyo Monorail",
+      "title": "Hamamatsucho IC fares",
+      "url": "https://www.tokyo-monorail.co.jp/guidance/pdf/fare_hamamatucho.pdf",
+      "watch_for": "Haneda adult IC prices"
+    },
+    {
+      "operator": "Keio",
+      "title": "Rail announcements",
+      "url": "https://www.keio.co.jp/news/update/announce/news_all.html",
+      "watch_for": "New Line construction and gate or passage changes"
+    },
+    {
+      "operator": "Keio",
+      "title": "Shinjuku station",
+      "url": "https://www.keio.co.jp/train/station/ko01_shinjuku/",
+      "watch_for": "Keio New Line station map and elevator changes"
+    },
+    {
+      "operator": "Keio",
+      "title": "Rail fare chart",
+      "url": "https://www.keio.co.jp/train/ticket/fare_chart/fare_chart_km.html",
+      "watch_for": "Onward fare changes separate from the airport-to-Toei total"
+    },
+    {
+      "operator": "Keisei",
+      "title": "Official notices and train status",
+      "url": "https://www.keisei.co.jp/",
+      "watch_for": "Fare decisions, service reductions and engineering notices"
+    },
+    {
+      "operator": "Keisei",
+      "title": "Fare revision application",
+      "url": "https://www.keisei.co.jp/news/detail.php?CN=8109",
+      "watch_for": "Proposed March 2028 fare revision; not in force as of verification"
+    },
+    {
+      "operator": "Keisei",
+      "title": "Skyliner fares",
+      "url": "https://www.keisei.co.jp/keisei/tetudou/skyliner/jp/skyliner/ticket.php",
+      "watch_for": "Base fare and reserved-seat supplement"
+    },
+    {
+      "operator": "Keisei",
+      "title": "Airport weekday timetables",
+      "url": "https://keisei.ekitan.com/search/timetable/station/682-7/d1?dw=0",
+      "watch_for": "Direct Access Express destinations and departures"
+    },
+    {
+      "operator": "Keisei",
+      "title": "Keisei Ueno station map",
+      "url": "https://www.keisei.co.jp/keisei/tetudou/stationmap/pdf/jp/101.pdf",
+      "watch_for": "Concourse, connecting passage and lift arrangements"
+    },
+    {
+      "operator": "Taito City",
+      "title": "Ueno Chuo-dori Underground Walkway",
+      "url": "https://www.city.taito.lg.jp/virtualmuseum/index.html",
+      "watch_for": "Passage opening hours and municipal closures (passage owner, not a fare source)"
+    },
+    {
+      "operator": "Toei Subway",
+      "title": "Subway notices",
+      "url": "https://www.kotsu.metro.tokyo.jp/pickup_information/news/subway/",
+      "watch_for": "Station construction and the restoration of wheelchair mode at Mita platform 4"
+    },
+    {
+      "operator": "Keio",
+      "title": "Chofu station and interchanges",
+      "url": "https://www.keio.co.jp/train/station/ko18_chofu/",
+      "watch_for": "Keio New Line through-trains and station access"
+    },
+    {
+      "operator": "Keio Bus",
+      "title": "Adult fares",
+      "url": "https://www.keio-bus.com/bus/fare/",
+      "watch_for": "Chofu-area fare changes"
+    },
+    {
+      "operator": "Keio Bus / Odakyu Bus",
+      "title": "Chofu North Exit bus boarding map",
+      "url": "https://transfer.navitime.biz/bus-navi/pc/diagram/BusAboardMap?stCode=00020920",
+      "watch_for": "Relocation of stands and Jindaiji routes"
+    },
+    {
+      "operator": "Odakyu Bus",
+      "title": "Tokyo district fare table",
+      "url": "https://www.odakyubus.co.jp/regular/tariff/tokyo/",
+      "watch_for": "Chofu fare changes and exceptions"
+    },
+    {
+      "operator": "Jindaiji Temple",
+      "title": "Temple access",
+      "url": "https://www.jindaiji.or.jp/contact/general-information.php",
+      "watch_for": "Nearby stop names and access changes"
+    },
+    {
+      "operator": "University of Electro-Communications",
+      "title": "Campus visitor rules",
+      "url": "https://www.uec.ac.jp/about/facilities/extramural.html",
+      "watch_for": "Campus access restrictions and public facilities"
+    },
+    {
+      "operator": "UEC Co-op",
+      "title": "Operating calendar",
+      "url": "https://www.univcoop.jp/uec/schedule/",
+      "watch_for": "Cafeteria closures and reduced hours"
+    },
+    {
+      "operator": "Keio Bus",
+      "title": "Local bus announcements",
+      "url": "https://www.keio-bus.com/",
+      "watch_for": "Chofu–Jindaiji timetable revisions and diversions"
+    },
+    {
+      "operator": "Odakyu Bus",
+      "title": "Chofu North Exit bus map",
+      "url": "https://transfer.navitime.biz/odakyubus/pc/diagram/BusAboardMap?stCode=00070059",
+      "watch_for": "Stand 12 routes and temporary bay changes"
+    },
+    {
+      "title": "Tokyo Dome · Event calendar",
+      "url": "https://www.tokyo-dome.co.jp/dome/event",
+      "operator": "Tokyo Dome",
+      "watch_for": "Event dates and start times"
+    },
+    {
+      "title": "Tokyo Dome · Venue access routes",
+      "url": "https://www.tokyo-dome.co.jp/dome/access",
+      "operator": "Tokyo Dome",
+      "watch_for": "Venue routes and station exits"
+    },
+    {
+      "title": "JR East · Suidobashi station and exits",
+      "url": "https://www.jreast.co.jp/estation/station/info.aspx?StationCD=891",
+      "operator": "JR East",
+      "watch_for": "Suidobashi exit signage"
+    },
+    {
+      "title": "Toei Subway · Suidobashi station and exit map",
+      "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/suidobashi.html",
+      "operator": "Toei Subway",
+      "watch_for": "Suidobashi exits and works"
+    },
+    {
+      "title": "Tokyo Metro · Korakuen station map",
+      "url": "https://www.tokyometro.jp/station/korakuen/yardmap/index_print.html",
+      "operator": "Tokyo Metro",
+      "watch_for": "Korakuen exits and closures"
+    },
+    {
+      "title": "Toei Subway · Kasuga station map",
+      "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/kasuga.html",
+      "operator": "Toei Subway",
+      "watch_for": "Kasuga exits and works"
+    },
+    {
+      "title": "Bunkyo Ward · Area planning map (p. 16)",
+      "url": "https://www.city.bunkyo.lg.jp/documents/4458/shiryo2.pdf#page=16",
+      "operator": "Bunkyo Ward",
+      "watch_for": "Area works and map"
+    },
+    {
+      "title": "Shinjuku Police · Touts and overcharging advice",
+      "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/shokai/ichiran/kankatsu/shinjuku/about_ps/safe_drinking.html",
+      "operator": "Tokyo Metropolitan Police",
+      "watch_for": "Kabukicho touting and overcharging advisories"
+    },
+    {
+      "title": "Shinjuku Ward · Street solicitation ordinance",
+      "url": "https://www.city.shinjuku.lg.jp/anzen/kikikanri01_000001_00057.html",
+      "operator": "Shinjuku Ward",
+      "watch_for": "Street solicitation rules"
+    },
+    {
+      "title": "Tokyo Metro · Shinjuku-sanchome station map",
+      "url": "https://www.tokyometro.jp/station/shinjuku-sanchome/yardmap/index_print.html",
+      "operator": "Tokyo Metro",
+      "watch_for": "Shinjuku-sanchome exits and works"
+    },
+    {
+      "title": "Toei Subway · Shinjuku-sanchome station",
+      "url": "https://www.kotsu.metro.tokyo.jp/subway/stations/shinjuku-sanchome.html",
+      "operator": "Toei Subway",
+      "watch_for": "Shinjuku-sanchome exit notices"
+    },
+    {
+      "title": "Shinjuku Tourism Association · Suehiro-dori access from C3",
+      "url": "https://www.kanko-shinjuku.jp/event/st-20250630-cy-2025-cm-6-so-ne-vi-1120/article_5398.html",
+      "operator": "Shinjuku Tourism Association",
+      "watch_for": "Suehiro-dori wayfinding"
+    },
+    {
+      "title": "Sumitomo Realty · Tower shops and dining",
+      "url": "https://office.sumitomo-rd.co.jp/shops",
+      "operator": "Sumitomo Realty",
+      "watch_for": "Dining directory"
+    },
+    {
+      "title": "Yodobashi Camera · West Shinjuku store map",
+      "url": "https://www.yodobashi.com/ec/store/map/0011/",
+      "operator": "Yodobashi Camera",
+      "watch_for": "West-side access"
+    }
+  ],
+  "dataset_revision": "0.5",
+  "based_on_revision": "0.3.1",
+  "scene_categories": [
+    {
+      "id": "airport_transfers",
+      "label": "Airport Transfers"
+    },
+    {
+      "id": "local_and_suburban_mobility",
+      "label": "Local & Suburban Mobility"
+    },
+    {
+      "id": "dining_and_safety_zones",
+      "label": "Dining & Safety Zones"
+    }
+  ]
+}</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), raw=$('dataset').textContent.trim(), data=JSON.parse(raw);
+const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e;};
+const link=(name,url)=>{const a=el('a',name);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;};
+const block=(title,cls='')=>{const s=el('section',null,'card '+cls);s.append(el('h2',title));return s;};
+function links(sources){const s=el('div',null,'sources');sources.forEach(a=>s.append(link(a.title,a.url)));return s;}
+
+const category=$('category'), scene=$('scene');
+data.scene_categories.forEach(c=>{const o=el('option',c.label);o.value=c.id;category.append(o);});
+const last={};
+function fillScenes(){
+ const nodes=data.nodes.filter(n=>n.scene_category===category.value);
+ scene.replaceChildren();
+ nodes.forEach(n=>{const o=el('option',n.selector_label);o.value=n.id;scene.append(o);});
+ if(last[category.value] && nodes.some(n=>n.id===last[category.value]))scene.value=last[category.value];
+ render();
+}
+let current;
+function render(){
+ current=data.nodes.find(n=>n.id===$('scene').value)||data.nodes[0];
+ const n=current, v=$('scene-content');v.replaceChildren();last[category.value]=n.id;$('scene-update').textContent='Showing '+n.selector_label;
+ v.append(el('p',n.selector_label,'scene-name'));
+ const chain=el('div',null,'chain');chain.setAttribute('aria-label','Route or zone chain');
+ n.route_chain.forEach((step,i)=>{if(i)chain.append(el('span',step.via,'hop'));chain.append(el('span',step.place,'stop'));});
+ const verdict=block(n.scene_category==='dining_and_safety_zones'?'Verdict · Where to go':'Verdict · Take this route','verdict');verdict.append(el('p',n.verdict,'lead'));v.append(chain,verdict);
+ const warns=el('div',null,'alerts');
+ n.alerts.forEach(w=>{const x=el('aside',null,'alert');x.append(el('strong','[ALERT]'),el('p',w.text),links(w.source_urls.map((url,i)=>({title:'Official source '+(i+1),url}))));warns.append(x);});
+ v.append(warns);
+ const guides=el('div',null,'grid');
+ const why=block('Why Google Maps Fails');why.append(el('p',n.local_heuristic.google_maps_illusion),el('p',n.local_heuristic.why_this_wins));
+ const traps=block('Galapagos Traps');const ul=el('ul');n.local_heuristic.galapagos_traps_to_warn.forEach(t=>ul.append(el('li',t)));traps.append(ul);guides.append(why,traps);v.append(guides);
+ const local=block('Local heuristic');local.append(el('p','Local guidance, not a timetable, a crowd forecast, or a safety rating.','quiet'));
+ (n.local_heuristic.estimates||[]).forEach(x=>{const p=el('p');p.append(el('strong',x.label+': '),document.createTextNode(x.display));local.append(p);});
+ if(Number.isFinite(n.local_heuristic.luggage_friction_score))local.append(el('p','Luggage-friction score: '+n.local_heuristic.luggage_friction_score+' (lower means easier).'));v.append(local);
+ const official=block('Verified Specs');official.append(el('p','Facts sourced from operators or public authorities. PARTIAL means some details lack official confirmation; UNVERIFIED means none was found for that claim.','quiet'));
+ Object.values(n.official_verified).forEach(x=>{const i=el('div',null,'item'), head=el('div',null,'row'), status=el('span',x.status,'tag');status.dataset.status=x.status;head.append(el('strong',x.label),status);i.append(head,el('p',x.display),links(x.sources));official.append(i);});v.append(official);
+}
+category.addEventListener('change',fillScenes);scene.addEventListener('change',render);fillScenes();
+$('staff').addEventListener('click',()=>{const n=current.staff_card_jp;$('staff-title').textContent=n.title;$('staff-jp').textContent=n.japanese_text;$('staff-en').textContent=n.english_meaning;$('staff-dialog').showModal();});
+$('staff-dialog').addEventListener('click',e=>{if(e.target===$('staff-dialog')){const d=e.target.getBoundingClientRect();if(e.clientX<d.left||e.clientX>d.right||e.clientY<d.top||e.clientY>d.bottom)e.target.close();}});
+$('staff-dialog').addEventListener('close',()=>$('staff').focus());
+$('raw').textContent=raw;
+$('copy').addEventListener('click',async()=>{const s=$('copied');try{if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(raw);s.textContent='Copied.';return;}}catch{}const t=el('textarea');t.value=raw;t.readOnly=true;t.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.append(t);t.focus();t.select();t.setSelectionRange(0,raw.length);let ok=false;try{ok=document.execCommand('copy');}catch{}t.remove();if(ok){s.textContent='Copied.';$('copy').focus();}else{const p=$('raw');p.focus();const r=document.createRange();r.selectNodeContents(p);const sel=window.getSelection();sel?.removeAllRanges();sel?.addRange(r);s.textContent='JSON selected. Use your device’s Copy command.';}});
+data.monitoring_urls.forEach(x=>{const r=el('li');r.append(link(x.operator+' · '+x.title,x.url),document.createTextNode(' — '+x.watch_for));$('monitor').append(r);});
+</script></body></html>
+

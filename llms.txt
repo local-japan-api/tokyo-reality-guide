@@ -1,0 +1,29 @@
+# Tokyo Local Reality Layer
+
+> A bilingual field guide to Tokyo’s tricky transfers, downhill walks, and practical dining zones for travelers with bags or children. English guidance, Japanese phrases to show staff.
+
+Avoid Mega-Hubs. High-Ground First. Skip Local Buses where rail or walking is a better local choice (Chofu–Jindaiji is a scoped exception). Safe Dining Zoning means choosing lower-friction alternatives, not guaranteed safety.
+
+## Start here
+
+- [Agent dataset](./api.json): JSON v0.6, derived from v0.5. Fetch this file directly rather than parsing the page.
+- [Traveler guide](./index.html): seven interactive scenes with official references and Japanese cards.
+
+## Seven scenes
+
+- **Haneda → Mita Line corridor**: Keep the transfer inside Toei at Mita for Hibiya, Otemachi, Suidobashi, and Kasuga.
+- **Haneda → Shinjuku / Keio New Line**: Monorail to Hamamatsucho, walk to Daimon, then take the Oedo Line to the Keio New Line connection.
+- **Narita → Keisei Ueno**: Reach the Ginza or Oedo Line through the underground passage; check its hours.
+- **Hongo-sanchome downhill**: Start high and walk down toward Kasuga/Korakuen or Yushima/Kanda Myojin.
+- **Shinsen-Shinjuku → Chofu & Jindaiji**: Stay on a through train to Chofu. Ask at the gate for the signed suburban bus or walk via Fuda Tenjin and UEC; cafeteria visitor access is unverified.
+- **Tokyo Dome & Bunkyo dining**: On event days, try Korakuen/Kasuga or walk south from Suidobashi toward Jimbocho. There is no JR exit signed “South Exit.”
+- **Shinjuku dining & safety**: Avoid tout-led walk-ins. Try the Yodobashi side, Suehiro-dori (C3), or a Nishi-Shinjuku tower restaurant.
+
+## JSON contract
+
+- Root: `version`, `source_version`, `dataset`, `verified_on_jst`, `principles`, `nodes`, `sources`.
+- Select a node by `id`, `category`, or `title`. Categories: `airport_transfers`, `local_and_suburban_mobility`, `dining_and_safety_zones`.
+- Follow `verdict`. In the route chain, `via[i]` links `stops[i]` to `stops[i+1]`. `staff_ja` is a Japanese phrase intended to be shown verbatim.
+- `official_verified` contains named facts with `status`, typed `value`, numeric `sources`, and an optional `note`. Resolve each source number to a URL using the top-level `sources` map. `PARTIAL` can contain unverified subfields; `UNVERIFIED` is not a confirmation.
+- `local_heuristic` holds local judgment, not live crowd levels, official timings, step-free assurances, or safety guarantees. Check `alerts` and fresh operator notices before using the advice.
+- Prices are in JPY when marked `jpy`; timetable examples are dated, not predictions. The endpoint is a static file, not a live route API, OAuth endpoint, or MCP server. Agents and tools can ingest the file after it is hosted.

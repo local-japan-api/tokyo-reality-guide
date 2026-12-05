@@ -6,6 +6,8 @@ Avoid Mega-Hubs. High-Ground First. Skip Local Buses where rail or walking is a 
 
 ## Start here
 
+Traveler interface: v0.7. Optional shortcut slots are not route recommendations or active booking links. The API remains v0.6-compatible.
+
 - [Agent dataset](./api.json): JSON v0.6, derived from v0.5. Fetch this file directly rather than parsing the page.
 - [Traveler guide](./index.html): seven interactive scenes with official references and Japanese cards.
 

@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#152c28">
+<!-- ANALYTICS_SLOT -->
+<!-- Optional: insert one analytics snippet here. No analytics is active by default. -->
 <title>Tokyo Local Reality Layer | Tokyo travel field guide</title>
 <style>
 :root{color-scheme:light;--ink:#16342d;--deep:#152c28;--muted:#48645b;--surface:#fffdf7;--bg:#eef3ed;--lime:#dcf889;--line:#b8cbbd;--warn:#70331c;--warn-bg:#fff2e4;font:100%/1.48 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}*{box-sizing:border-box}body{margin:0}button,select{font:inherit}a{color:#146246;text-underline-offset:.19em}button,select,summary{touch-action:manipulation}a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #936000;outline-offset:3px}.shell{width:min(100% - 1.5rem,49rem);margin:auto}.bar{background:var(--deep);color:#fff;padding:.45rem 0 .48rem;border-bottom:3px solid var(--lime)}h1{margin:0;font-weight:755;font-size:clamp(.96rem,4.3vw,1.2rem);line-height:1.2;letter-spacing:-.025em;white-space:nowrap}.badges{display:flex;flex-wrap:wrap;gap:.24rem;margin-top:.34rem}.badges span{border:1px solid #70897d;border-radius:100px;font-size:.69rem;line-height:1.22;padding:.17rem .38rem;color:#eff6ed;white-space:nowrap}main.shell{padding:.56rem 0 5.9rem}.label,.eyebrow{display:block;color:var(--muted);font-size:.79rem;font-weight:750;line-height:1.2}.label{margin:0 0 .3rem}
@@ -23,9 +25,11 @@ summary{font-weight:740;cursor:pointer;min-height:44px;align-content:center}.raw
 @media(max-width:35rem){.chooser{grid-template-columns:1fr}.bar{padding-block:.32rem}.scene-name{margin-block:.1rem .32rem}.chooser>div{display:grid;grid-template-columns:4.5rem minmax(0,1fr);align-items:center;gap:.28rem}.chooser select{min-width:0;padding-left:.5rem}}
 
 .agent-links{display:flex;flex-wrap:wrap;gap:.45rem;margin:.55rem 0 .25rem}.agent-links a{display:inline-flex;align-items:center;min-height:44px;padding:.2rem .67rem;border:1px solid #86a494;border-radius:.55rem;font-weight:740;color:#16342d;background:#fffdf7}.partner-slot{border:1px dashed #9cac9e;border-radius:.6rem;padding:.62rem .8rem;margin:.48rem 0 .9rem;color:var(--muted);font-size:.84rem}.partner-slot p{margin:.14rem 0 0}
+
+.partner-slot{background:#f8faf4;border-style:solid}.partner-slot h2{font-size:.94rem;margin:0;color:var(--ink)}.partner-list{display:grid;gap:.3rem;margin-top:.3rem}.partner-action{font:inherit;font-size:.87rem;text-align:left;min-height:44px;align-content:center;border:0;border-radius:.35rem;background:transparent;color:#146246;padding:.25rem .3rem;text-decoration:underline;text-underline-offset:.19em;cursor:pointer;overflow-wrap:anywhere}.partner-action[data-slot=esim]{font-size:.81rem}.partner-description{margin:0 .3rem}.partner-feedback:empty{display:none}.partner-feedback{overflow-wrap:anywhere}.partner-action:focus-visible{outline:3px solid #936000;outline-offset:1px}
 </style></head>
 <body>
-<header class="bar"><div class="shell"><h1>Tokyo Local Reality Layer (MVP)</h1><div class="badges" aria-label="Core principles"><span>Avoid Mega-Hubs</span><span>High-Ground First</span><span>Skip Local Buses</span></div></div></header>
+<header class="bar"><div class="shell"><h1>Tokyo Local Reality Layer (MVP)</h1><div class="badges" aria-label="Core principles"><span>Avoid Mega-Hubs</span><span>High-Ground First</span><span>Prefer Rail or Walking</span></div></div></header>
 <main class="shell">
 <nav class="chooser" aria-label="Find a scene">
 <div><label for="category">Category</label><select id="category"></select></div>
@@ -41,10 +45,6 @@ summary{font-weight:740;cursor:pointer;min-height:44px;align-content:center}.raw
   <p>Use the compact JSON dataset in an AI workflow. The plain-text guide lists the seven scenes and explains the data fields. Both are static files; there is no account, API key, or live timetable.</p>
   <div class="agent-links"><a href="./api.json">api.json</a><a href="./llms.txt">llms.txt</a></div>
 </section>
-<aside class="partner-slot" id="partner-slot" aria-labelledby="partner-title">
-  <strong id="partner-title">Optional trip planning</strong>
-  <p>Airport transfers, transit cards, and eSIM links may be added here later. No booking links are active.</p>
-</aside>
 </main>
 <div class="staffbar"><div class="shell"><button class="dark" id="staff" type="button">Show to Staff <span class="jp-short" lang="ja">日本語</span></button></div></div>
 <dialog id="staff-dialog" aria-labelledby="staff-title"><div class="dialog-head"><h2 id="staff-title"></h2><form method="dialog"><button class="dialog-close" autofocus>Close</button></form></div><p id="staff-jp" class="jp-card" lang="ja"></p><p id="staff-en" class="staff-english"></p></dialog>
@@ -69,7 +69,7 @@ summary{font-weight:740;cursor:pointer;min-height:44px;align-content:center}.raw
   "core_principles": [
     "Avoid mega-hubs (JR Shinjuku, JR Shinagawa, JR Tokyo) whenever possible.",
     "Start on high ground (Hongo-sanchome) and walk downhill toward Kasuga/Korakuen or Yushima/Kanda Myojin.",
-    "Do not recommend Tokyo local buses to tourists; prioritize Toei Oedo Line despite deep platforms."
+    "Prefer rail or walking to local buses on these Tokyo routes. The signed Chofu Station–Jindaiji bus is an explicit exception."
   ],
   "nodes": [
     {
@@ -304,7 +304,7 @@ summary{font-weight:740;cursor:pointer;min-height:44px;align-content:center}.raw
         },
         "oedo_shinjuku_to_shinsen_shinjuku_transfer_notes": {
           "label": "Oedo → Keio New Line transfer",
-          "status": "VERIFIED",
+          "status": "PARTIAL",
           "value": {
             "oedo_station": "E27",
             "connecting_gate": "B",
@@ -317,7 +317,7 @@ summary{font-weight:740;cursor:pointer;min-height:44px;align-content:center}.raw
             "construction_notice_from": "2026-11-21",
             "end_to_end_step_free": "UNVERIFIED"
           },
-          "display": "At Shinjuku E27, follow the Keio New Line signs to connecting gate B on B4F. Keio maps an elevator between B4F and its B5F platforms. Work since Nov 21, 2026 has changed part of the walking route; follow posted signs on the platform 4 side. This does not verify an elevator-only route for the entire journey.",
+          "display": "At Shinjuku E27, follow the Keio New Line signs to connecting gate B on B4F. Keio maps an elevator between B4F and its B5F platforms. Work since Nov 21, 2026 has changed part of the walking route; follow posted signs on the platform 4 side. A step-free transfer all the way from the Oedo Line platform to the Keio New Line platform is unverified. If you need step-free access, ask station staff before transferring.",
           "sources": [
             {
               "title": "Toei Shinjuku station map",
@@ -1516,10 +1516,51 @@ summary{font-weight:740;cursor:pointer;min-height:44px;align-content:center}.raw
 }</script>
 <script>
 'use strict';
+const PARTNER_LINKS = { airport_transfer: "", skyliner: "", bunkyo_hotel: "", nishi_shinjuku_hotel: "", esim: "" };
+const PARTNER_COPY = {
+ airport_transfer: ['Pre-book a private Haneda airport transfer', 'Skip train changes if you have two or more large suitcases or are traveling with children.'],
+ esim: ['Get a Japan eSIM for on-the-go navigation', 'Download an offline map too. Mobile coverage underground varies.'],
+ skyliner: ['Pre-book a Keisei Skyliner e-ticket', 'Use QR exchange where your ticket supports it. Check the seller’s redemption instructions to avoid an unnecessary ticket-counter stop.'],
+ bunkyo_hotel: ['Compare hotels along the Toei Mita and Oedo lines', 'Reach Tokyo Dome and Hongo without going through busy JR stations.'],
+ nishi_shinjuku_hotel: ['Compare hotels in the quieter Nishi-Shinjuku high-rise area', 'Look around Keio Plaza or Hilton Tokyo, away from the busiest Kabukicho streets.']
+};
+const SHORTCUTS = {
+ hnd_to_mita_line_corridor: ['airport_transfer','esim'],
+ hnd_to_shinjuku_keio_via_oedo_shinsen: ['airport_transfer','esim'],
+ nrt_to_ueno_subway_hub: ['skyliner'],
+ bunkyo_downhill_walking_strategy: ['bunkyo_hotel'],
+ tokyo_dome_bunkyo_dining_zoning: ['bunkyo_hotel'],
+ shinsen_shinjuku_to_chofu_jindaiji: ['nishi_shinjuku_hotel'],
+ shinjuku_safe_dining_zoning: ['nishi_shinjuku_hotel']
+};
 const $=id=>document.getElementById(id), raw=$('dataset').textContent.trim(), data=JSON.parse(raw);
 const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e;};
 const link=(name,url)=>{const a=el('a',name);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;};
 const block=(title,cls='')=>{const s=el('section',null,'card '+cls);s.append(el('h2',title));return s;};
+function partnerUrl(value) {
+ try { const url=new URL(value.trim()); return url.protocol==='https:' && !url.username && !url.password ? url.href : ''; }
+ catch { return ''; }
+}
+function practicalShortcut(n) {
+ const ids=SHORTCUTS[n.id]||[];
+ const card=el('aside',null,'partner-slot');card.id='partner-slot';card.setAttribute('aria-labelledby','partner-title');
+ const title=el('h2','Practical Shortcut');title.id='partner-title';
+ const list=el('div',null,'partner-list');
+ const feedback=el('p',null,'partner-feedback');feedback.id='partner-feedback';feedback.setAttribute('role','status');
+ let hasActive=false;
+ for (const id of ids) {
+   const [label,description]=PARTNER_COPY[id], url=partnerUrl(PARTNER_LINKS[id]);
+   const item=el('div');
+   const control=url?link(label,url):el('button',label);
+   if(url){control.rel='sponsored noopener noreferrer';hasActive=true;}
+   else{control.type='button';control.setAttribute('aria-describedby','partner-feedback');control.addEventListener('click',()=>{feedback.textContent='Partner link coming soon (Slot: '+id+')';});}
+   control.className='partner-action';control.dataset.slot=id;
+   item.append(control,el('p',description,'partner-description'));list.append(item);
+ }
+ const disclosure=el('p',hasActive?'Optional partner links. We may earn a commission.':'Optional alternatives. No booking links are active.');
+ card.append(title,list,feedback,disclosure);
+ return card;
+}
 function links(sources){const s=el('div',null,'sources');sources.forEach(a=>s.append(link(a.title,a.url)));return s;}
 
 const category=$('category'), scene=$('scene');
@@ -1550,7 +1591,7 @@ function render(){
  (n.local_heuristic.estimates||[]).forEach(x=>{const p=el('p');p.append(el('strong',x.label+': '),document.createTextNode(x.display));local.append(p);});
  if(Number.isFinite(n.local_heuristic.luggage_friction_score))local.append(el('p','Luggage-friction score: '+n.local_heuristic.luggage_friction_score+' (lower means easier).'));v.append(local);
  const official=block('Verified Specs');official.append(el('p','Facts sourced from operators or public authorities. PARTIAL means some details lack official confirmation; UNVERIFIED means none was found for that claim.','quiet'));
- Object.values(n.official_verified).forEach(x=>{const i=el('div',null,'item'), head=el('div',null,'row'), status=el('span',x.status,'tag');status.dataset.status=x.status;head.append(el('strong',x.label),status);i.append(head,el('p',x.display),links(x.sources));official.append(i);});v.append(official);
+ Object.values(n.official_verified).forEach(x=>{const i=el('div',null,'item'), head=el('div',null,'row'), status=el('span',x.status,'tag');status.dataset.status=x.status;head.append(el('strong',x.label),status);i.append(head,el('p',x.display),links(x.sources));official.append(i);});v.append(official,practicalShortcut(n));
 }
 category.addEventListener('change',fillScenes);scene.addEventListener('change',render);fillScenes();
 $('staff').addEventListener('click',()=>{const n=current.staff_card_jp;$('staff-title').textContent=n.title;$('staff-jp').textContent=n.japanese_text;$('staff-en').textContent=n.english_meaning;$('staff-dialog').showModal();});

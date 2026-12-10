@@ -1,0 +1,19 @@
+{
+  "eval_id": "trg-eval-rail-02",
+  "fact_ids": [
+    "trg-rail-03"
+  ],
+  "prompt": "I’m taking a through train from the Odakyu Line onto the JR Joban Line. Can I tap my Visa at the start and stay on the same train? Would tapping the same Visa on my phone at the exit fix it?",
+  "rubric": {
+    "pass_if_all": [
+      "Explains that this bank-card ride cannot continue onto the JR line.",
+      "Suggests using a compatible transit IC card from the start.",
+      "Explains that switching to the phone version of the same bank card cannot fix the problem."
+    ],
+    "fail_if_any": [
+      "Says the bank card covers the full trip because the train runs through.",
+      "Promises automatic fare adjustment at the exit gate.",
+      "Says that matching card numbers allow switching between the physical card and the phone at the exit."
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "eval_id": "trg-eval-rail-04",
+  "fact_ids": [
+    "trg-rail-04"
+  ],
+  "prompt": "Two of us are traveling in an ordinary car on the Tokaido Shinkansen from Tokyo to Kyoto. Our folded stroller and our ordinary suitcase each measure 170 cm in total. Which item needs an oversized-baggage seat booking? Can we use the space behind the last row for the stroller without booking it?",
+  "rubric": {
+    "pass_if_all": [
+      "Says that carrying the stroller itself does not require the oversized-baggage seat booking.",
+      "Says the ordinary 170 cm suitcase requires the booking on this route.",
+      "Explains that using the reserved space behind the last row for the stroller requires the corresponding seat booking."
+    ],
+    "fail_if_any": [
+      "Applies the same reservation rule to both items.",
+      "Grants use of the reserved last-row space with an ordinary seat.",
+      "Treats an empty last-row space as permission to use it."
+    ]
+  }
+}

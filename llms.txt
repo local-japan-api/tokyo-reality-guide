@@ -50,3 +50,7 @@ Traveler interface: v0.7. Optional shortcut slots are not route recommendations 
 - **For cash with a foreign card, start with Seven Bank or Japan Post Bank:** Try Seven Bank or Japan Post Bank; match the network and check fees and hours. Compare conversion terms; choosing JPY is not a universal savings guarantee. (`money-foreign-card-atm-compatibility`). [Seven Bank overseas cards](https://www.sevenbank.co.jp/intlcard/card2.html) · [Japan Post Bank international ATM service](https://www.jp-bank.japanpost.jp/en/ias/en_ias_index.html)
 
 For details, see [api.json](./api.json): join each `field_reports` entry to `field_reports_verification.by_id` by report ID. Prefer verification notes and current official sources on conflicts; local observations are not universal rules.
+
+## Ground truth and evaluation cases
+
+Read the 9 entries in [api.json](./api.json) under `ground_truth` for rail fares and payment, reservations, airport luggage delivery, ward smoking and waste rules, restaurant bills and Shinkansen stroller storage. Each entry gives its sources, verification date and exceptions. The [stroller and suitcase example](./evals/v0.1/stroller-and-suitcase-on-the-shinkansen.json) is one of four v0.1 cases with pass/fail criteria.

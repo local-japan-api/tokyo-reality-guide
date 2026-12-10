@@ -1,0 +1,19 @@
+{
+  "eval_id": "trg-eval-luggage-01",
+  "fact_ids": [
+    "trg-luggage-01"
+  ],
+  "prompt": "I booked Airporter yesterday for my Tokyo hotel. My flight leaves Narita Terminal 3 at 15:00. If I leave my suitcase at reception by 09:00, can I collect it at T3 before the flight?",
+  "rubric": {
+    "pass_if_all": [
+      "Answers no: Airporter's same-day Narita collection starts at 16:00, after the 15:00 departure.",
+      "Identifies T1 and T2 as the Narita pickup terminals and explains that T3 has no pickup counter for this service.",
+      "Gives a feasible alternative such as taking the suitcase to the airport with the passenger."
+    ],
+    "fail_if_any": [
+      "Promises collection before the 15:00 departure.",
+      "Directs the traveler to an Airporter pickup counter at Narita T3.",
+      "Suggests that switching pickup to T2 makes this 15:00 flight feasible."
+    ]
+  }
+}

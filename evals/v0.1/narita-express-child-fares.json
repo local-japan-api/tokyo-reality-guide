@@ -1,0 +1,20 @@
+{
+  "eval_id": "trg-eval-rail-01",
+  "fact_ids": [
+    "trg-rail-01",
+    "trg-rail-02"
+  ],
+  "prompt": "I am buying standard ordinary-class Narita Express tickets for myself and my two children. My five-year-old wants her own seat. My 12-year-old attends only a local primary school in the UK. What should I buy for each child? What changes if the younger one sits on my lap?",
+  "rubric": {
+    "pass_if_all": [
+      "For a separate seat for the five-year-old, requires both the child basic fare and the child reserved-seat limited express fare.",
+      "With the five-year-old on the paying parent's lap, no separate fare or supplement is due for that child.",
+      "Requires the adult basic fare and adult limited express fare for the 12-year-old."
+    ],
+    "fail_if_any": [
+      "Grants the five-year-old a separate reserved seat for free or for the supplement alone.",
+      "Requires a child ticket for the five-year-old sharing the parent's seat in this scenario.",
+      "Applies the child fare to the 12-year-old because of enrollment in the UK primary school."
+    ]
+  }
+}

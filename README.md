@@ -1,5 +1,7 @@
 # Tokyo Local Reality Guide
 
+Pinned v0.1.0 resources: [api.json](https://raw.githubusercontent.com/local-japan-api/tokyo-reality-guide/v0.1.0/api.json) · [llms.txt](https://raw.githubusercontent.com/local-japan-api/tokyo-reality-guide/v0.1.0/llms.txt) · [evals/v0.1/](https://github.com/local-japan-api/tokyo-reality-guide/tree/v0.1.0/evals/v0.1)
+
 ---
 
 ## Support
